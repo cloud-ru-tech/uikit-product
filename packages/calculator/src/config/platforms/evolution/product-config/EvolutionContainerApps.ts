@@ -2,6 +2,11 @@ import { CONTROL, FormConfig } from '../../../../components';
 import { WORKING_HOURS_PER_PERIOD_ITEMS, WorkingHoursSpecification } from '../../../../constants';
 import { generateInstanceConfigItems, getMaxWorkingHoursAmount, getNumeralWord } from '../../../utils';
 
+enum ResourceType {
+  ContainerApps = 'containerApps',
+  ContainerJobs = 'containerJobs',
+}
+
 const configItems = generateInstanceConfigItems(
   [
     [0.1, 256],
@@ -12,14 +17,45 @@ const configItems = generateInstanceConfigItems(
   ['vCPU', 'МБ RAM'],
 );
 
+const resourceTypeItems = [
+  {
+    value: ResourceType.ContainerApps,
+    label: 'Container Services',
+  },
+  {
+    value: ResourceType.ContainerJobs,
+    label: 'Container Jobs',
+  },
+];
+
+const alertDescriptionByResourceType = {
+  [ResourceType.ContainerApps]: 'Первые 25 vCPU и 50 ГБ RAM не тарифицируется каждый месяц в рамках free tier',
+  [ResourceType.ContainerJobs]: 'Первые 5 vCPU и 10 ГБ RAM не тарифицируется каждый месяц в рамках free tier',
+};
+
 export const EVOLUTION_CONTAINER_APPS_CONFIG: FormConfig = {
-  ui: ['serviceAlert', ['config'], ['workingHours', 'workingHoursSpecification']],
+  ui: ['type', 'serviceAlert', ['config'], ['workingHours', 'workingHoursSpecification']],
   controls: {
+    type: {
+      type: CONTROL.Carousel,
+      defaultValue: ResourceType.ContainerApps,
+      accessorKey: 'type',
+      items: resourceTypeItems,
+      decoratorProps: {
+        label: 'Выбор продукта',
+      },
+    },
     serviceAlert: {
       type: CONTROL.Alert,
       uiProps: {
         description: 'Первые 25 vCPU и 50 ГБ RAM не тарифицируется каждый месяц в рамках free tier',
       },
+      watchedControls: { type: 'type' },
+      relateFn: ({ type }: { type: ResourceType }) => ({
+        uiProps: {
+          description: alertDescriptionByResourceType[type],
+        },
+      }),
       accessorKey: 'tarification',
     },
     config: {
