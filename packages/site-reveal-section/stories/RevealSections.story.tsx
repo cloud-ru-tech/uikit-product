@@ -39,6 +39,7 @@ export const Default: StoryObj<RevealSectionsProps> = {
   args: {
     skipFirst: true,
     disabled: false,
+    skipInitialViewport: false,
     duration: 650,
     delay: 0,
     offset: 28,

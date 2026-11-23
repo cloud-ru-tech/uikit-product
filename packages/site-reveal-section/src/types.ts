@@ -1,13 +1,60 @@
 import type { CSSProperties, HTMLAttributes } from 'react';
 
+/** Общие настройки однократной анимации появления секций при прокрутке. */
 export type RevealAnimationOptions = {
+  /**
+   * Показывает содержимое без анимации, сохраняя обёртку секции.
+   * @default false
+   */
   disabled?: boolean;
+  /**
+   * Показывает секции в начальной области просмотра без анимации; остальные появляются при прокрутке.
+   * Начальная проверка не учитывает rootMargin и threshold. Режим выбирается при монтировании.
+   * @default false
+   */
+  skipInitialViewport?: boolean;
+  /**
+   * Длительность анимации в миллисекундах. Неотрицательное число.
+   * @default 650
+   */
   duration?: number;
+  /**
+   * Задержка анимации в миллисекундах после достижения порога видимости секции. Неотрицательное число.
+   * В группе отсчитывается отдельно для каждой секции и не зависит от её индекса.
+   * @default 0
+   */
   delay?: number;
+  /**
+   * Начальное смещение по вертикали в пикселях. Положительное значение задаёт появление снизу.
+   * При 0 анимируется только прозрачность.
+   * @default 28
+   */
   offset?: number;
+  /**
+   * Функция изменения скорости анимации в формате CSS transition-timing-function.
+   * @default 'ease'
+   */
   easing?: CSSProperties['transitionTimingFunction'];
+  /**
+   * Отступы области наблюдения от границ области просмотра в формате IntersectionObserver.
+   * Отрицательный нижний отступ откладывает появление до входа секции глубже в область просмотра.
+   * @default '0px 0px -40px 0px'
+   */
   rootMargin?: IntersectionObserverInit['rootMargin'];
+  /**
+   * Доля видимой части секции от 0 до 1, необходимая для запуска анимации.
+   * Для массива используется наименьший порог; пустой массив означает 0.
+   * Большой порог может быть недостижим для секции выше области просмотра.
+   * @default 0
+   */
   threshold?: IntersectionObserverInit['threshold'];
 };
 
-export type RevealSectionProps = HTMLAttributes<HTMLDivElement> & RevealAnimationOptions;
+/** Настройки анимации и стандартные HTML-атрибуты обёртки div. */
+export type RevealSectionProps = HTMLAttributes<HTMLDivElement> &
+  RevealAnimationOptions & {
+    /** CSS-класс обёртки секции. В группе применяется к каждой анимируемой секции. */
+    className?: string;
+    /** Стили обёртки секции. В группе применяются к каждой анимируемой секции. */
+    style?: CSSProperties;
+  };

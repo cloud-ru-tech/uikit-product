@@ -5,9 +5,11 @@ import { CSSProperties, useEffect, useRef, useState } from 'react';
 import { RevealSectionProps } from '../types';
 import styles from './styles.module.scss';
 
+/** Однократно анимирует появление содержимого при прокрутке, добавляя обёртку div. */
 export function RevealSection({
   children,
   disabled = false,
+  skipInitialViewport = false,
   duration = 650,
   delay = 0,
   offset = 28,
@@ -19,12 +21,14 @@ export function RevealSection({
   ...rest
 }: RevealSectionProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const [revealState, setRevealState] = useState<'hidden' | 'visible' | 'disabled'>('hidden');
+  const [revealState, setRevealState] = useState<'pending' | 'hidden' | 'visible' | 'disabled'>(
+    skipInitialViewport ? 'pending' : 'hidden',
+  );
 
   useEffect(() => {
     const element = ref.current;
 
-    if (!element || revealState !== 'hidden') return;
+    if (!element || revealState === 'visible' || revealState === 'disabled') return;
 
     if (disabled || typeof IntersectionObserver === 'undefined') {
       setRevealState('disabled');
@@ -33,18 +37,33 @@ export function RevealSection({
 
     const observer = new IntersectionObserver(
       entries => {
+        if (revealState === 'pending') {
+          const entry = entries[entries.length - 1];
+          if (!entry) return;
+
+          setRevealState(entry.isIntersecting ? 'disabled' : 'hidden');
+          if (entry.isIntersecting) observer.disconnect();
+          return;
+        }
+
         if (entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= observer.thresholds[0])) {
           setRevealState('visible');
           observer.disconnect();
         }
       },
-      { rootMargin, threshold },
+      revealState === 'pending' ? { rootMargin: '0px', threshold: 0 } : { rootMargin, threshold },
     );
 
     observer.observe(element);
 
     return () => observer.disconnect();
   }, [disabled, revealState, rootMargin, threshold]);
+
+  const shouldSkipTransition =
+    disabled ||
+    revealState === 'disabled' ||
+    revealState === 'pending' ||
+    (skipInitialViewport && revealState === 'hidden');
 
   const animationStyle: CSSProperties = {
     '--reveal-duration': `${duration}ms`,
@@ -61,7 +80,7 @@ export function RevealSection({
       className={[styles.root, className].filter(Boolean).join(' ')}
       style={animationStyle}
       data-revealed={revealState !== 'hidden' || disabled}
-      data-reveal-disabled={disabled || revealState === 'disabled' || undefined}
+      data-reveal-disabled={shouldSkipTransition || undefined}
     >
       {children}
     </div>

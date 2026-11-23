@@ -19,6 +19,12 @@ export default meta;
 
 const Template: StoryFn<RevealSectionProps> = args => (
   <div>
+    <RevealSection {...args} id={undefined}>
+      <section style={{ minHeight: 240, padding: 24, border: '1px solid currentColor' }}>
+        <h2>Initial viewport</h2>
+        <p>Enable skipInitialViewport and remount the story to show this section without animation.</p>
+      </section>
+    </RevealSection>
     <div style={{ minHeight: '100vh', padding: 24, boxSizing: 'border-box' }}>
       Scroll down to reveal the section. Remount the story to replay the animation.
     </div>
@@ -36,6 +42,7 @@ export const Default: StoryObj<RevealSectionProps> = {
   render: Template,
   args: {
     disabled: false,
+    skipInitialViewport: false,
     duration: 650,
     delay: 0,
     offset: 28,
