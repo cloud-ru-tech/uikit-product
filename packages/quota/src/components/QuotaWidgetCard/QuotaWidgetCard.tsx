@@ -6,6 +6,8 @@ import { TruncateString } from '@snack-uikit/truncate-string';
 import { Typography } from '@snack-uikit/typography';
 
 import { QuotaItem } from '../../types';
+import { BinaryQuotaStatus, getBinaryQuotaStatus } from '../../utils/binaryQuota';
+import { checkIsExceeded } from '../../utils/checkIsExceeded';
 import { formatNumber } from '../../utils/formatNumber';
 import { getPercent } from '../../utils/getPercent';
 import { QuotaTooltip } from './components/QuotaTooltip';
@@ -33,6 +35,31 @@ function getProgressAppearance(percent: number) {
 export function QuotaWidgetCard({ quota, ...props }: QuotaWidgetCardProps) {
   const { t } = useLocale('Quota');
 
+  if (quota.isBinary) {
+    const status = getBinaryQuotaStatus(quota.limit);
+    const content = (
+      <div className={styles.card} data-binary {...props}>
+        <Typography.SansBodyM className={styles.title}>
+          <TruncateString maxLines={2} text={quota.name} />
+        </Typography.SansBodyM>
+
+        <Typography.SansLabelM className={styles.binaryStatus} data-status={status}>
+          {t(`binaryStatus.${status}`)}
+        </Typography.SansLabelM>
+      </div>
+    );
+
+    if (status !== BinaryQuotaStatus.Denied) {
+      return content;
+    }
+
+    return (
+      <Tooltip triggerClassName={styles.tooltip} hoverDelayOpen={500} tip={<QuotaTooltip quota={quota} />}>
+        {content}
+      </Tooltip>
+    );
+  }
+
   const percent = getPercent(quota);
 
   const rows = [
@@ -48,7 +75,7 @@ export function QuotaWidgetCard({ quota, ...props }: QuotaWidgetCardProps) {
 
   return (
     <Tooltip triggerClassName={styles.tooltip} hoverDelayOpen={500} tip={<QuotaTooltip quota={quota} />}>
-      <div className={styles.card} data-exhausted={quota.remains === 0} {...props}>
+      <div className={styles.card} data-exhausted={checkIsExceeded(quota)} {...props}>
         <div className={styles.header}>
           <Typography.SansBodyM className={styles.title}>
             <TruncateString maxLines={2} text={quota.name} />

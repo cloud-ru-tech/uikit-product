@@ -9,7 +9,7 @@ import styles from './styles.module.scss';
 
 type ProjectHeaderProps = Pick<
   QuotaWidgetPropsBase,
-  'projectName' | 'canEditQuota' | 'isError' | 'onIncreaseQuotaClick'
+  'projectName' | 'canEditQuota' | 'isError' | 'onRequestQuotaClick'
 > & {
   quotasUrl: string;
   onQuotasUrlClick?: () => void;
@@ -22,7 +22,7 @@ export function ProjectHeader({
   quotasUrl,
   canEditQuota,
   isError,
-  onIncreaseQuotaClick,
+  onRequestQuotaClick,
   onQuotasUrlClick,
 }: ProjectHeaderProps) {
   const { t } = useLocale('Quota');
@@ -44,7 +44,7 @@ export function ProjectHeader({
       </div>
 
       {canEditQuota && !isError && (
-        <ButtonOutline appearance='neutral' label={t('increaseQuota')} size='s' onClick={onIncreaseQuotaClick} />
+        <ButtonOutline appearance='neutral' label={t('requestQuota')} size='s' onClick={onRequestQuotaClick} />
       )}
     </div>
   );

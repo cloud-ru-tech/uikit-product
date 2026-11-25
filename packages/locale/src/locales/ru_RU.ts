@@ -412,7 +412,7 @@ export const ru_RU: typeof en_GB = {
       noQuotes: 'Квоты проекта {{project}}',
     },
     widgetSubtitle: 'Остаток на текущий момент',
-    increaseQuota: 'Увеличить квоту',
+    requestQuota: 'Запросить квоту',
     cardAvailable: 'Доступно',
     cardRemaining: 'Остаток',
     tooltipAvailable: 'Доступно',
@@ -424,6 +424,12 @@ export const ru_RU: typeof en_GB = {
     },
     errorText: 'Не удалось загрузить данные',
     errorButton: 'Обновить',
+    binaryStatus: {
+      allowed: 'Можно использовать',
+      denied: 'Нельзя использовать',
+      unset: 'Не установлено',
+    },
+    tooltipBinaryHint: 'Чтобы изменить квоту, обратитесь к администратору квот или организации',
   },
   SiteHero: { Main: { platforms: 'Платформы' } },
   SiteMedia: {

@@ -410,7 +410,7 @@ export const en_GB = {
       noQuotes: 'Project quotas {{project}}',
     },
     widgetSubtitle: 'Current balance',
-    increaseQuota: 'Increase quota',
+    requestQuota: 'Request quota',
     cardAvailable: 'Available',
     cardRemaining: 'Remaining',
     tooltipAvailable: 'Available',
@@ -422,6 +422,12 @@ export const en_GB = {
     },
     errorText: 'Failed to load data',
     errorButton: 'Refresh',
+    binaryStatus: {
+      allowed: 'Can be used',
+      denied: 'Cannot be used',
+      unset: 'Not set',
+    },
+    tooltipBinaryHint: 'To change the quota, contact the quota or organization administrator',
   },
   SiteHero: { Main: { platforms: 'Platforms' } },
   SiteMedia: {

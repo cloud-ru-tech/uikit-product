@@ -64,3 +64,12 @@
 .unit {
   color: var.$sys-neutral-text-light;
 }
+
+.binaryStatus[data-family='sans'][data-purpose='label'][data-size='m'] {
+  font-weight: 400;
+  color: var.$sys-neutral-text-light;
+
+  &[data-status='allowed'] {
+    color: var.$sys-primary-text-support;
+  }
+}

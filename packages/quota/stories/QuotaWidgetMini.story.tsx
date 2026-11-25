@@ -19,8 +19,8 @@ function onRefresh() {
   toaster.userAction.neutral({ label: 'onRefresh', 'data-test-id': 'onRefresh' });
 }
 
-function onIncreaseQuotaClick() {
-  toaster.userAction.neutral({ label: 'onIncreaseQuotaClick', 'data-test-id': 'onIncreaseQuotaClick' });
+function onRequestQuotaClick() {
+  toaster.userAction.neutral({ label: 'onRequestQuotaClick', 'data-test-id': 'onRequestQuotaClick' });
 }
 
 function onWidgetOpen() {
@@ -33,7 +33,7 @@ function Template(args: QuotaWidgetMiniProps) {
       <QuotaWidgetMini
         {...args}
         onRefresh={onRefresh}
-        onIncreaseQuotaClick={onIncreaseQuotaClick}
+        onRequestQuotaClick={onRequestQuotaClick}
         onWidgetOpen={onWidgetOpen}
       />
     </div>

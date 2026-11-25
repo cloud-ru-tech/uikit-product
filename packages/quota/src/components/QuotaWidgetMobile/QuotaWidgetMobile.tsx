@@ -24,7 +24,7 @@ export function QuotaWidgetMobile({
   canEditQuota,
   isOpen,
   onClose,
-  onIncreaseQuotaClick,
+  onRequestQuotaClick,
   ...props
 }: QuotaWidgetMobileProps) {
   const { t } = useLocale('Quota');
@@ -43,8 +43,8 @@ export function QuotaWidgetMobile({
           ? undefined
           : {
               appearance: 'neutral',
-              label: t('increaseQuota'),
-              onClick: onIncreaseQuotaClick,
+              label: t('requestQuota'),
+              onClick: onRequestQuotaClick,
             }
       }
       content={

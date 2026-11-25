@@ -9,6 +9,8 @@ export type QuotaItem = {
   remains: number;
   /** Единица измерения квоты */
   unitDisplayName: string;
+  /** Бинарная квота: limit 1/0/-1 отображается как статус */
+  isBinary?: boolean;
 };
 
 export type QuotaWidgetPropsBase = {
@@ -26,8 +28,8 @@ export type QuotaWidgetPropsBase = {
   projectName: string;
   /** Флаг наличия прав на редактирование квот, влияет на отображение кнопки увеличения квот */
   canEditQuota: boolean;
-  /** Колбек нажатия на кнопку увеличения квот */
-  onIncreaseQuotaClick?: () => void;
+  /** Колбек нажатия на кнопку запроса квот */
+  onRequestQuotaClick?: () => void;
   /** Колбек открытия виджета квот */
   onWidgetOpen?: () => void;
 };

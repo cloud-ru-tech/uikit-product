@@ -2,6 +2,7 @@ import { useLocale } from '@cloud-ru/uikit-product-locale';
 import { Typography } from '@snack-uikit/typography';
 
 import { QuotaItem } from '../../../../types';
+import { checkIsExceeded } from '../../../../utils/checkIsExceeded';
 import { formatNumber } from '../../../../utils/formatNumber';
 import styles from './styles.module.scss';
 
@@ -11,6 +12,14 @@ type QuotaTooltipProps = {
 
 export function QuotaTooltip({ quota }: QuotaTooltipProps) {
   const { t } = useLocale('Quota');
+
+  if (quota.isBinary) {
+    return (
+      <div className={styles.content}>
+        <Typography.SansBodyS>{t('tooltipBinaryHint')}</Typography.SansBodyS>
+      </div>
+    );
+  }
 
   const rows = [
     { label: t('tooltipAvailable'), value: quota.limit },
@@ -30,7 +39,7 @@ export function QuotaTooltip({ quota }: QuotaTooltipProps) {
         </div>
       ))}
 
-      {quota.remains === 0 && (
+      {checkIsExceeded(quota) && (
         <div className={styles.exhausted}>
           <Typography.SansBodyS tag='div'>{t('tooltipExhaustedHint.first')}</Typography.SansBodyS>
           <Typography.SansBodyS tag='div'>{t('tooltipExhaustedHint.second')}</Typography.SansBodyS>

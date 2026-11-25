@@ -8,6 +8,7 @@ import { ChevronDownSVG, ChevronUpSVG } from '@snack-uikit/icons';
 
 import { QuotaCardsGrid } from '../../helperComponents/QuotaCardsGrid';
 import { QuotaWidgetPropsBase } from '../../types';
+import { checkIsExceeded } from '../../utils/checkIsExceeded';
 import { ProjectHeader } from './components/ProjectHeader';
 import styles from './styles.module.scss';
 
@@ -31,7 +32,7 @@ export function QuotaWidget({
   projectName,
   quotasUrl,
   canEditQuota,
-  onIncreaseQuotaClick,
+  onRequestQuotaClick,
   onWidgetOpen,
   onQuotasUrlClick,
   buttonProps,
@@ -47,7 +48,7 @@ export function QuotaWidget({
     }
   };
 
-  const exhaustedCount = quotas.filter(item => item.remains === 0).length;
+  const exhaustedCount = quotas.filter(item => checkIsExceeded(item)).length;
 
   return (
     <Dropdown
@@ -62,7 +63,7 @@ export function QuotaWidget({
             quotasUrl={quotasUrl}
             canEditQuota={canEditQuota}
             isError={isError}
-            onIncreaseQuotaClick={onIncreaseQuotaClick}
+            onRequestQuotaClick={onRequestQuotaClick}
             onQuotasUrlClick={onQuotasUrlClick}
           />
 

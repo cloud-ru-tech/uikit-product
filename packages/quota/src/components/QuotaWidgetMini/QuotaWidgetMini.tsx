@@ -8,6 +8,7 @@ import { Typography } from '@snack-uikit/typography';
 
 import { QuotaCardsGrid } from '../../helperComponents/QuotaCardsGrid';
 import { QuotaWidgetPropsBase } from '../../types';
+import { checkIsExceeded } from '../../utils/checkIsExceeded';
 import styles from './styles.module.scss';
 
 export type QuotaWidgetMiniProps = WithSupportProps<
@@ -28,13 +29,13 @@ export function QuotaWidgetMini({
   projectName,
   canEditQuota,
   isExpandedDefault,
-  onIncreaseQuotaClick,
+  onRequestQuotaClick,
   onWidgetOpen,
   ...props
 }: QuotaWidgetMiniProps) {
   const { t } = useLocale('Quota');
 
-  const exhaustedCount = quotas.filter(item => item.remains === 0).length;
+  const exhaustedCount = quotas.filter(item => checkIsExceeded(item)).length;
 
   const handleExpandedChange = (expanded: string | undefined) => {
     if (expanded) {
@@ -81,9 +82,9 @@ export function QuotaWidgetMini({
             className={styles.button}
             fullWidth
             appearance='neutral'
-            label={t('increaseQuota')}
+            label={t('requestQuota')}
             size='s'
-            onClick={onIncreaseQuotaClick}
+            onClick={onRequestQuotaClick}
           />
         )}
       </AccordionPrimary.CollapseBlock>
