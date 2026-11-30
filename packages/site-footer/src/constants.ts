@@ -1,3 +1,7 @@
+import { createElement } from 'react';
+
+import { CloudStatusSVG } from '@cloud-ru/uikit-product-icons';
+
 import {
   type FooterColumn,
   type FooterContent,
@@ -37,6 +41,12 @@ const CONTACTS_COLUMN: FooterColumn = {
           text: 'support@cloud.ru',
           id: 'support-cloud-ru',
           url: 'mailto:support@cloud.ru',
+        },
+        {
+          text: 'Статус сервисов',
+          id: 'status-servisov',
+          url: '/status',
+          icon: createElement(CloudStatusSVG),
         },
       ],
     },

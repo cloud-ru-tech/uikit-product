@@ -14,7 +14,17 @@ export type FooterLinkProps = FooterLinkItem &
     className?: string;
   };
 
-export function FooterLink({ text, url, target, id, onClick, className, onElementClick, onNavigate }: FooterLinkProps) {
+export function FooterLink({
+  text,
+  icon,
+  url,
+  target,
+  id,
+  onClick,
+  className,
+  onElementClick,
+  onNavigate,
+}: FooterLinkProps) {
   const handleClick = useFooterClick({ onElementClick, onNavigate });
   const dataQa = `footer-link-${id ?? url ?? text}`;
 
@@ -26,9 +36,16 @@ export function FooterLink({ text, url, target, id, onClick, className, onElemen
     );
 
   const label = (
-    <Typography className={styles.text} family='sans' purpose='body' size='m'>
-      {text}
-    </Typography>
+    <>
+      {icon && (
+        <span aria-hidden='true' className={styles.icon}>
+          {icon}
+        </span>
+      )}
+      <Typography className={styles.text} family='sans' purpose='body' size='m'>
+        {text}
+      </Typography>
+    </>
   );
 
   if (!url) {

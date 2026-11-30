@@ -3,6 +3,7 @@
 .root {
   display: inline-flex;
   align-items: center;
+  gap: 4px;
 
   color: ste.$sys-neutral-text-support;
   text-decoration: none;
@@ -22,6 +23,11 @@
   background: none;
   font: inherit;
   text-align: start;
+}
+
+.icon {
+  display: inline-flex;
+  flex-shrink: 0;
 }
 
 .text {

@@ -1,4 +1,4 @@
-import { MouseEvent, MouseEventHandler } from 'react';
+import { MouseEvent, MouseEventHandler, ReactNode } from 'react';
 
 import { ValueOf } from '@snack-uikit/utils';
 
@@ -30,6 +30,7 @@ export type FooterHandlers = {
 
 export type FooterLinkItem = {
   text: string;
+  icon?: ReactNode;
   url?: string;
   target?: FooterLinkTarget;
   id?: string;
