@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# 19.3.0 (2026-11-30)
+
+
+### Features
+
+* **PDS-4465:** add new icons ([dfd93fd](https://github.com/cloud-ru-tech/uikit-product/commit/dfd93fdd9cc3da3aa7dd28e89dc29e7f12bcb047))
+* **PDS-4701:** add new icons ([f0c45aa](https://github.com/cloud-ru-tech/uikit-product/commit/f0c45aa70c612f7f4cd73567db602fa921adb9a0))
+
+
+
+
+
 # 19.2.0 (2026-10-09)
 
 

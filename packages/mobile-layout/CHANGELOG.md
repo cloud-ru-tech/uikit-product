@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 3.0.5 (2026-11-30)
+
+**Note:** Version bump only for package @cloud-ru/uikit-product-mobile-layout
+
+
+
+
+
 ## 3.0.4 (2026-11-13)
 
 **Note:** Version bump only for package @cloud-ru/uikit-product-mobile-layout

@@ -1,7 +1,7 @@
 {
   "name": "@cloud-ru/uikit-product-site-section",
   "title": "Site Section",
-  "version": "2.0.6",
+  "version": "2.0.7",
   "sideEffects": [
     "*.css",
     "*.woff",
