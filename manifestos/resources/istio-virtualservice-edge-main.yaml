@@ -13,20 +13,6 @@ spec:
   - match:
     - uri:
         prefix: "/product/"
-      headers:
-        test:
-          exact: "true"
-    rewrite:
-      uri: "/"
-    route:
-    - destination:
-        host: uikit-product
-        subset: new
-        port:
-          number: 8080
-  - match:
-    - uri:
-        prefix: "/product/"
       withoutHeaders:
         ui-uikit-product: {}
     rewrite:
@@ -34,6 +20,6 @@ spec:
     route:
     - destination:
         host: uikit-product
-        subset: old
+        subset: stable
         port:
           number: 8080

@@ -2,28 +2,28 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: uikit-product-old
+  name: uikit-product
   namespace: ui-uikit-product
   labels:
     app: uikit-product
-    version: old
+    version: stable
 spec:
   replicas: 2
   selector:
     matchLabels:
-      version: old
+      version: stable
   template:
     metadata:
       labels:
         app: uikit-product
-        version: old
+        version: stable
       annotations:
         sidecar.istio.io/proxyCPU: "10m"
         sidecar.istio.io/proxyMemory: "64Mi"
     spec:
       containers:
-      - name: uikit-product-old
-        image: old
+      - name: uikit-product
+        image: app
         env:
         - name: LOG_LEVEL
           value: 'info'
