@@ -1,7 +1,7 @@
 {
   "name": "@cloud-ru/uikit-product-site-reveal-section",
   "title": "Site Reveal Section",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "sideEffects": [
     "*.css",
     "*.woff",
