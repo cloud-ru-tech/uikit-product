@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# 2.10.0 (2026-12-04)
+
+
+### Features
+
+* **EVOCA-2785:** updates containerApps config for calculator ([a4ae630](https://github.com/cloud-ru-tech/uikit-product/commit/a4ae630172c5765c0d0d32356be180371d7f784a))
+
+
+
+
+
 ## 2.9.1 (2026-11-30)
 
 **Note:** Version bump only for package @cloud-ru/uikit-product-calculator
