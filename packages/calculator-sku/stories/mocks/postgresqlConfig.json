@@ -1,0 +1,690 @@
+{
+    "success": true,
+    "lang": "ru",
+    "resultCode": "001",
+    "data": {
+        "resources": [
+            {
+                "id": "a9c187fa-1847-4557-aa81-036f3961f5ea",
+                "product_id": "093c1a83-949f-4004-8196-30b93186b217",
+                "name": "База данных объем RAM",
+                "int_name": "dbaas_postgresql_ram",
+                "instance_count_min": 1,
+                "instance_count_max": 1,
+                "quantity_min": 0,
+                "required": true,
+                "display_order": 2,
+                "characteristics": [
+                    {
+                        "id": "3dbe9428-1e41-42d3-b844-8221f7a0f071",
+                        "name": "Режим развертывания",
+                        "description": "Режим развертывания",
+                        "display_order": 1,
+                        "required": true,
+                        "value_kind": "VALUE_KIND_STRING",
+                        "int_name": "postgres_ram_type",
+                        "public_ui_description": "Режимы развертывания кластера отличаются объемом ресурсов и уровнем безопасности"
+                    }
+                ],
+                "sku_list": [
+                    {
+                        "id": "6d73129c-ad00-421d-8e50-983210c39891",
+                        "characteristic_values": [],
+                        "resource_spec_code": "paas_postgres.ram#freetier#evolution"
+                    },
+                    {
+                        "id": "371b866c-92f4-40be-bfcd-7d57af7f03fa",
+                        "characteristic_values": [
+                            {
+                                "characteristic_id": "3dbe9428-1e41-42d3-b844-8221f7a0f071",
+                                "value": {
+                                    "kind": "VALUE_KIND_STRING",
+                                    "string_value": "business"
+                                },
+                                "public_ui_description": "",
+                                "description": " Бизнес"
+                            }
+                        ],
+                        "resource_spec_code": "paas_postgres.ram#business#evolution"
+                    },
+                    {
+                        "id": "fc3587c0-5a35-436f-84ae-0b7ad5a40e10",
+                        "characteristic_values": [
+                            {
+                                "characteristic_id": "3dbe9428-1e41-42d3-b844-8221f7a0f071",
+                                "value": {
+                                    "kind": "VALUE_KIND_STRING",
+                                    "string_value": "standard"
+                                },
+                                "public_ui_description": "",
+                                "description": "Стандарт"
+                            }
+                        ],
+                        "resource_spec_code": "paas_postgres.ram#standard#evolution"
+                    }
+                ]
+            },
+            {
+                "id": "dde26de6-7f2e-4385-abd1-50c2208724b6",
+                "product_id": "093c1a83-949f-4004-8196-30b93186b217",
+                "name": "База данных количество vCPU",
+                "int_name": "dbaas_postgresql_cpu",
+                "instance_count_min": 1,
+                "instance_count_max": 1,
+                "quantity_min": 0,
+                "required": true,
+                "display_order": 1,
+                "characteristics": [
+                    {
+                        "id": "fd8e63ef-b416-4de9-a264-c777cf60af52",
+                        "name": "Режим развертывания",
+                        "description": "Режим развертывания",
+                        "display_order": 1,
+                        "required": true,
+                        "value_kind": "VALUE_KIND_STRING",
+                        "int_name": "postgresql_type",
+                        "public_ui_description": "Режимы развертывания кластера отличаются объемом ресурсов и уровнем безопасности"
+                    },
+                    {
+                        "id": "",
+                        "name": "Тип кластера",
+                        "description": "",
+                        "display_order": 2,
+                        "required": false,
+                        "value_kind": "VALUE_KIND_STRING",
+                        "int_name": "",
+                        "public_ui_description": ""
+                    }
+                ],
+                "sku_list": [
+                    {
+                        "id": "e9837f7e-36ef-4101-ae41-ac1c7bc55ae2",
+                        "characteristic_values": [],
+                        "resource_spec_code": "paas_postgres.cpu#freetier#evolution"
+                    },
+                    {
+                        "id": "3ed5c411-b788-476b-8687-cf2eb8630a0f",
+                        "characteristic_values": [
+                            {
+                                "characteristic_id": "fd8e63ef-b416-4de9-a264-c777cf60af52",
+                                "value": {
+                                    "kind": "VALUE_KIND_STRING",
+                                    "string_value": "business"
+                                },
+                                "public_ui_description": "test2",
+                                "description": "Бизнес"
+                            }
+                        ],
+                        "resource_spec_code": "paas_postgres.cpu#business#evolution"
+                    },
+                    {
+                        "id": "766b21ac-4898-4dd5-9833-754f741a3d02",
+                        "characteristic_values": [
+                            {
+                                "characteristic_id": "fd8e63ef-b416-4de9-a264-c777cf60af52",
+                                "value": {
+                                    "kind": "VALUE_KIND_STRING",
+                                    "string_value": "standard"
+                                },
+                                "public_ui_description": "",
+                                "description": "Стандарт"
+                            }
+                        ],
+                        "resource_spec_code": "paas_postgres.cpu#standard#evolution"
+                    }
+                ]
+            },
+            {
+                "id": "bb27ffd5-87ac-4ae9-83b4-094c1b4546b6",
+                "product_id": "093c1a83-949f-4004-8196-30b93186b217",
+                "name": "Хранилище",
+                "int_name": "storage_on_network_ssd_posgresql",
+                "instance_count_min": 1,
+                "instance_count_max": 1,
+                "quantity_min": 10,
+                "quantity_max": 16000,
+                "required": true,
+                "display_order": 3,
+                "characteristics": [
+                    {
+                        "id": "c1ebd7ae-a655-410d-888e-85f006f9601c",
+                        "name": "Тип хранилища",
+                        "description": "Тип хранилища",
+                        "display_order": 1,
+                        "required": true,
+                        "value_kind": "VALUE_KIND_STRING",
+                        "int_name": "type_storage",
+                        "public_ui_description": ""
+                    }
+                ],
+                "sku_list": [
+                    {
+                        "id": "585e5450-29e6-452e-9c3e-c26c0dfe91d8",
+                        "characteristic_values": [
+                            {
+                                "characteristic_id": "c1ebd7ae-a655-410d-888e-85f006f9601c",
+                                "value": {
+                                    "kind": "VALUE_KIND_STRING",
+                                    "string_value": "ssd"
+                                },
+                                "public_ui_description": "",
+                                "description": "SSD"
+                            }
+                        ],
+                        "resource_spec_code": "paas_postgres.storage#nvme#evolution"
+                    }
+                ]
+            }
+        ],
+        "rules": [
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgresql_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "business"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "storage_on_network_ssd_posgresql",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "range": {
+                                "min": 40,
+                                "max": 16000
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgresql_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "standard"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "storage_on_network_ssd_posgresql",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "range": {
+                                "min": 10,
+                                "max": 2000
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_INT",
+                            "int_value": "4"
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgresql_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "business"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "enum": {
+                                "values": [
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "8"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "16"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgres_ram_type"
+                        },
+                        "value_setup": {
+                            "value": {
+                                "kind": "VALUE_KIND_STRING",
+                                "string_value": "business"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgresql_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "business"
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_INT",
+                            "int_value": "16"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgres_ram_type"
+                        },
+                        "value_setup": {
+                            "value": {
+                                "kind": "VALUE_KIND_STRING",
+                                "string_value": "business"
+                            }
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "enum": {
+                                "values": [
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "32"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "64"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "128"
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_INT",
+                            "int_value": "8"
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgresql_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "business"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "enum": {
+                                "values": [
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "16"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "32"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "64"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgres_ram_type"
+                        },
+                        "value_setup": {
+                            "value": {
+                                "kind": "VALUE_KIND_STRING",
+                                "string_value": "business"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "Тип кластера"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "Single"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "multiply": 1
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "multiply": 1
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgresql_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "business"
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_INT",
+                            "int_value": "32"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgres_ram_type"
+                        },
+                        "value_setup": {
+                            "value": {
+                                "kind": "VALUE_KIND_STRING",
+                                "string_value": "business"
+                            }
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "enum": {
+                                "values": [
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "64"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "128"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "256"
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_INT",
+                            "int_value": "1"
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgresql_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "standard"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "enum": {
+                                "values": [
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "2"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "4"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "8"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgres_ram_type"
+                        },
+                        "value_setup": {
+                            "value": {
+                                "kind": "VALUE_KIND_STRING",
+                                "string_value": "standard"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "Тип кластера"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "Master/Replica"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "multiply": 2
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "multiply": 2
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_INT",
+                            "int_value": "2"
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_cpu",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgresql_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "standard"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_QUANTITY"
+                        },
+                        "value_setup": {
+                            "enum": {
+                                "values": [
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "4"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "8"
+                                    },
+                                    {
+                                        "kind": "VALUE_KIND_INT",
+                                        "int_value": "16"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "dbaas_postgresql_ram",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "postgres_ram_type"
+                        },
+                        "value_setup": {
+                            "value": {
+                                "kind": "VALUE_KIND_STRING",
+                                "string_value": "standard"
+                            }
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

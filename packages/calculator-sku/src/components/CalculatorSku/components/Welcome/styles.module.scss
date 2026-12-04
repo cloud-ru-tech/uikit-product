@@ -1,0 +1,74 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.welcome {
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: stv.$dimension-4m;
+  min-height: 464px;
+  padding: stv.$dimension-4m;
+  overflow: hidden;
+
+  /* stylelint-disable-next-line declaration-property-value-allowed-list */
+  z-index: 0;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    gap: stv.$dimension-3m;
+    min-height: auto;
+    padding: stv.$dimension-2m stv.$dimension-2m 150px;
+  }
+}
+
+.caption {
+  color: stv.$sys-neutral-text-light;
+}
+
+.welcomeHeadings {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: stv.$dimension-3m;
+}
+
+.welcomeSteps {
+  display: flex;
+  flex-direction: column;
+  gap: stv.$dimension-2m;
+}
+
+.welcomeStep {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.welcomeStepNumber {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background-color: stv.$sys-neutral-background;
+}
+
+.welcomeImage {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 400px;
+  height: 293px;
+  object-fit: cover;
+
+  /* stylelint-disable-next-line declaration-property-value-allowed-list */
+  z-index: -1;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    width: 240px;
+    height: 164px;
+  }
+}

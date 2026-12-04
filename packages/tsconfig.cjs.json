@@ -167,6 +167,9 @@
       "path": "./site-layout/tsconfig.cjs.json"
     },
     {
+      "path": "./calculator-sku/tsconfig.cjs.json"
+    },
+    {
       "path": "./site-footer/tsconfig.cjs.json"
     },
     {

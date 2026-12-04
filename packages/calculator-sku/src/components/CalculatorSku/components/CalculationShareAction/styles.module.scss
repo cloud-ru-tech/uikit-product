@@ -1,0 +1,7 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.tooltip {
+  display: flex;
+  align-items: center;
+  gap: stv.$dimension-050m;
+}

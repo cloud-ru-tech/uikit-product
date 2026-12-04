@@ -1,0 +1,29 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.header {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: stv.$dimension-2m;
+  padding: stv.$dimension-4m;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    flex-wrap: wrap;
+    gap: stv.$dimension-1m;
+    padding: stv.$dimension-2m;
+  }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: stv.$dimension-2m;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    flex: 1 0 100%;
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,15 @@
+.control {
+  min-width: 0;
+
+  &:empty {
+    display: none;
+  }
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.hidden {
+  display: none;
+}

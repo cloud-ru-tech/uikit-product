@@ -1,0 +1,29 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: stv.$dimension-1m;
+  box-sizing: border-box;
+  width: 100%;
+  padding: stv.$dimension-2m;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: stv.$dimension-050m;
+  overflow: hidden;
+}
+
+.cardTitle {
+  color: stv.$sys-neutral-text-main;
+}
+
+.cardDescription {
+  color: stv.$sys-neutral-text-support;
+}
+
+.cardTag {
+  margin-top: stv.$dimension-050m;
+}

@@ -1,0 +1,7 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: stv.$dimension-050m;
+}

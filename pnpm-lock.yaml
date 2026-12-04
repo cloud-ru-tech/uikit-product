@@ -639,6 +639,81 @@ importers:
         specifier: 'catalog:'
         version: 4.17.24
 
+  packages/calculator-sku:
+    dependencies:
+      '@cloud-ru/uikit-product-icons':
+        specifier: 19.3.0
+        version: link:../icons
+      '@cloud-ru/uikit-product-mobile-accordion':
+        specifier: 2.0.3
+        version: link:../mobile-accordion
+      '@cloud-ru/uikit-product-mobile-dropdown':
+        specifier: 3.0.3
+        version: link:../mobile-dropdown
+      '@cloud-ru/uikit-product-mobile-fields':
+        specifier: 3.1.1
+        version: link:../mobile-fields
+      '@cloud-ru/uikit-product-mobile-modal':
+        specifier: 3.0.3
+        version: link:../mobile-modal
+      '@cloud-ru/uikit-product-utils':
+        specifier: 10.0.0
+        version: link:../utils
+      '@snack-uikit/alert':
+        specifier: 0.16.28
+        version: 0.16.28(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/button':
+        specifier: 0.19.19
+        version: 0.19.19(react@18.2.0)
+      '@snack-uikit/card':
+        specifier: 0.20.20
+        version: 0.20.20(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/carousel':
+        specifier: 0.6.11
+        version: 0.6.11(@types/react@18.2.79)(react@18.2.0)
+      '@snack-uikit/chips':
+        specifier: 0.29.0
+        version: 0.29.0(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/divider':
+        specifier: 3.2.10
+        version: 3.2.10(react@18.2.0)
+      '@snack-uikit/fields':
+        specifier: 0.56.1
+        version: 0.56.1(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/icon-predefined':
+        specifier: 0.7.3
+        version: 0.7.3(react@18.2.0)
+      '@snack-uikit/locale':
+        specifier: 'catalog:'
+        version: 1.0.1
+      '@snack-uikit/modal':
+        specifier: 0.20.1
+        version: 0.20.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/scroll':
+        specifier: 0.11.0
+        version: 0.11.0(react@18.2.0)
+      '@snack-uikit/tag':
+        specifier: 0.15.21
+        version: 0.15.21(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/toggles':
+        specifier: 0.13.26
+        version: 0.13.26(@types/react@18.2.79)(react@18.2.0)
+      '@snack-uikit/tooltip':
+        specifier: 0.18.14
+        version: 0.18.14(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/truncate-string':
+        specifier: 0.7.13
+        version: 0.7.13(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/typography':
+        specifier: 0.8.4
+        version: 0.8.4(react@18.2.0)
+      '@snack-uikit/utils':
+        specifier: 4.0.2
+        version: 4.0.2(react@18.2.0)
+      classnames:
+        specifier: 2.5.1
+        version: 2.5.1
+
   packages/card-predefined:
     dependencies:
       '@cloud-ru/uikit-product-icons':
@@ -4836,6 +4911,11 @@ packages:
     peerDependencies:
       '@snack-uikit/locale': '*'
 
+  '@snack-uikit/calendar@0.13.20':
+    resolution: {integrity: sha512-Twu4Rbip/wnjJe6Q9MJQlbp+2s4tFq8HWwsmelZ6r/9jMgjAW5AnQTJNA1gUtkCn/srdft3aWFJSnx7HdfBvCA==}
+    peerDependencies:
+      '@snack-uikit/locale': '*'
+
   '@snack-uikit/calendar@0.14.3':
     resolution: {integrity: sha512-IQcPwjPyFP2Nec2Y3iHzCIAjvRMfegmQOFsSDryyXpWPrikvPG8OENt6/A5406k+nWqmafndLj87WhUYwI2V6g==}
     peerDependencies:
@@ -4852,6 +4932,9 @@ packages:
   '@snack-uikit/card@1.0.1':
     resolution: {integrity: sha512-NClGMemsgaOmNH0EqF7msIHyCvuqG7qOXquGYbGhpPOmGklwXuUq2t0hhkv2I/m5LzuNGN/4L0669HcpJAKHFw==}
 
+  '@snack-uikit/carousel@0.6.11':
+    resolution: {integrity: sha512-rCyCizI80LB9TFRDtL+61znWz2iviQjUBH7dDE7RHVuSR29zq78KkHjG3huoGxYLxvOc0xviSDRSUeuODaG46A==}
+
   '@snack-uikit/carousel@1.0.1':
     resolution: {integrity: sha512-x1cKXiSp4Na3qnf4v/bJb9GyvJOiaiB3g+B0m3sfviJkeP6wNH4LeUcE+Nyfnv4jU9g2ZR8G2rhcZIM/LDSzHQ==}
 
@@ -4867,6 +4950,11 @@ packages:
 
   '@snack-uikit/code-editor@1.0.1':
     resolution: {integrity: sha512-YFYqtgDRT3y23aQJSRpKZtL5yMVBReYORsgORpbL3oIRvFyPZkcUuwasoH54jgU1m8opXTbpIMF8V2/ugffNfQ==}
+
+  '@snack-uikit/color-picker@0.3.56':
+    resolution: {integrity: sha512-41Rl+qguMmNo+59CTdtFo3aSGz/b9WXCzmMuh5M6XDoB/GY0HHyAEAluQf6160xUaZydoZi1GRXjC8sEL7CS8Q==}
+    peerDependencies:
+      '@snack-uikit/locale': '*'
 
   '@snack-uikit/color-picker@0.3.59':
     resolution: {integrity: sha512-fD39ScDUEc6FRkX6iTOviVqAlmyJnvrFLkhigEG7hwnDBdR5wv63Hsj16fU9Z7jZP6boY2MC49Hf/ue+M85cXg==}
@@ -4916,11 +5004,19 @@ packages:
   '@snack-uikit/dropdown@0.5.6':
     resolution: {integrity: sha512-3+YrArTGodiK5QpcxrIS/WKJEwcIjvivNKDVVyliUtRZJGm74uYKXx1VY+rIjZLGBT1ACil1eNNW7Mv26CyANA==}
 
+  '@snack-uikit/dropdown@0.5.7':
+    resolution: {integrity: sha512-Ftm3dkGeVjpsQyyOiS/2ddeltpRD0a4YH3XZbocfq7upaZ9hTarjh+a1qAt4JWY0IvAIE4T+XYIl3eABEEpMDg==}
+
   '@snack-uikit/dropdown@0.5.8':
     resolution: {integrity: sha512-cBOYDtjm6G6DQY16yUCBgckmeGk9uIVkTTa7JuBcvnpiJ4euNYPPDqzcYGEILqWV+k2YGN8Ffp5StYnMwHTFEQ==}
 
   '@snack-uikit/dropdown@1.0.1':
     resolution: {integrity: sha512-zSV1x8Nzc0Bqa3s/svCG9USvHi0J+yoipfhoI9A1S6vLKhPw3KMFikGef1ZerDxC233UFt/T0dgJIMW1JbfdYA==}
+
+  '@snack-uikit/fields@0.56.1':
+    resolution: {integrity: sha512-RsDRaNba7RQFJewAxxdefzNUX7LahSk7DpmERuVBdk4rwJR6QwS1+xZL4CDR/1wxxGPovyhb+9qf1V27ohndkg==}
+    peerDependencies:
+      '@snack-uikit/locale': '*'
 
   '@snack-uikit/fields@0.57.4':
     resolution: {integrity: sha512-hy+kFT9JoAbmWbg6qFBOwvh5DAekrFAUvZqdl0tgMlqCm11Aw92jdPX2SdeHrjhMWEBB/X8KFXGw3mBAwzf0/w==}
@@ -4943,6 +5039,9 @@ packages:
 
   '@snack-uikit/icon-predefined@0.7.12':
     resolution: {integrity: sha512-cKGCaTLk8yv7lBDjJor9x8dBnRCoaIVCnXAhIs8MjiS3l89AZ5A02mCbuNURDGrwkKVdqCXmxjwQP8TDZXLcqg==}
+
+  '@snack-uikit/icon-predefined@0.7.3':
+    resolution: {integrity: sha512-E/pjkGS+n4D3j2pP7pVYC/rcO/b/QDBixCJvJAm3jsaTd+k3UHkY69EwfJ2GPbmcb2peSN/Bsvv9tgw1pXlK1w==}
 
   '@snack-uikit/icon-predefined@1.0.1':
     resolution: {integrity: sha512-FJqAk4N2bia6ztpy1Puy/x8yxN1TPRSpjl0lDRHhd03jkRWQjl2Ovtu07MMke53bqFKwyWeGobyfjwZWzj2ldg==}
@@ -4982,6 +5081,9 @@ packages:
 
   '@snack-uikit/link@0.17.20':
     resolution: {integrity: sha512-+BDZ4X1JAJmDa0wmYK3+VVRljtaxtwpSi16AnWph2LKuvZq3R4Skimrems31aNJ7BEFGq/eajcAEt8dQM4VeJg==}
+
+  '@snack-uikit/link@0.18.2':
+    resolution: {integrity: sha512-kbglJFX9SUnQ3ah1qfhtp26EKTuY/2hNmwJMYaaXqI8/fkOEzsHkHxsAc7Flk20MOftA61LGqkRlvF8bMzchbA==}
 
   '@snack-uikit/link@0.18.4':
     resolution: {integrity: sha512-AzSPhb41wWGW76erGwhOGEy/s6iucEKc0t5Lp2t5DN0UuqkhvhwIj4KnED9eg8Xp6SYpbEKhO3wnvN8dvKE6mQ==}
@@ -5030,8 +5132,14 @@ packages:
   '@snack-uikit/modal@0.19.12':
     resolution: {integrity: sha512-OgS8tl03tvrph0P2um4bwrXBsMmIlWIZYPZ593DqOUXCjTzw5QMRXRQLz76nGsYUMzABn7Qn+U700pv0WZk5lQ==}
 
+  '@snack-uikit/modal@0.20.1':
+    resolution: {integrity: sha512-ydLdXsQdsqD5BGZK8xx5jDLKFMkKPAIH3S3t4VkEBWSUWEo1lOShoxTrxpfuItYjqHnGtJwIDNLsMQvM2eModg==}
+
   '@snack-uikit/modal@1.0.1':
     resolution: {integrity: sha512-EMnKsTYVVi4ia4lWua/vIg2qfmp9ePv66kQm2IbSDu2JWEIu4hLUb3iPOCwaxQLFFbU5RHUb5xg8HwZ7yIWmHg==}
+
+  '@snack-uikit/pagination@0.10.24':
+    resolution: {integrity: sha512-4Rp8MSa289kWqsydcmsQopp+L+MzuJcXMohOppPer4B7rIBQZTW5hTtBrtukpA/MymuSYZuuPF/h2MMYJMXsnQ==}
 
   '@snack-uikit/pagination@1.0.1':
     resolution: {integrity: sha512-/9G0Ddxa2/THg0HnwYV6WqGNcPaGgOhE06Gzr1piUxHT9NymejdAL8e19wVZk0AIzqFhMNXNRf7zQzg+J1NGvw==}
@@ -5041,6 +5149,9 @@ packages:
 
   '@snack-uikit/popover-private@0.15.6':
     resolution: {integrity: sha512-iA6qDYTV5FANNKKMirwXTtyi8/s3VAhf9UIH3cR/vJCOjlaWLOENVMYlJNQx650PKbGj/ZcmycYKDuz+0BhOJg==}
+
+  '@snack-uikit/popover-private@0.15.7':
+    resolution: {integrity: sha512-MUbSXIMbP0YpOqDO+SomiEL0ek5/6xnPdyHzDYWUwGhZxSVmixko/ahMVELFJy3AU/jwOISWfS1ZgQgzvKdA0A==}
 
   '@snack-uikit/popover-private@0.15.8':
     resolution: {integrity: sha512-IGPYxBlGMaoWC4DDD8j6lSK/bxgBlEFxYM2n61WR44kUWQjX9m41hTG70tqS8YgqpgvEpW+7pEwOUqNJ5c4cWA==}
@@ -5098,6 +5209,9 @@ packages:
   '@snack-uikit/search@1.0.1':
     resolution: {integrity: sha512-d5R/4yj+xyPE8/V4MfCm81EMp1/Qy/2jcbxLG+YDzoDKOJU8vEnB8M/KL+BYabnh2QXCxooH1H9Ez0ic/j02ew==}
 
+  '@snack-uikit/segmented-control@0.6.21':
+    resolution: {integrity: sha512-gHmG/1Fy53UYnP8a8oqVbCAZlLWaPDdBLEDB/zYYsJxmwuFowOOQoM1wUUgw20ioKCUgH+FhpR481ocAihSyDA==}
+
   '@snack-uikit/segmented-control@0.6.24':
     resolution: {integrity: sha512-1fv28qpxsG9BZ+Jvl8/fOLuOwedUwMyN46vuxtfjocQN3qm2EJyuth2fEnOjrQ/hp/TVHUC/H24DY8X0v2QQUA==}
 
@@ -5112,6 +5226,9 @@ packages:
 
   '@snack-uikit/slider@0.3.36':
     resolution: {integrity: sha512-Rkc5mxhq9xZTDG/L4T8u5LAUUo/s5TlIVTj251R1j+fwgIb8/gcnIMwSnjRK2MoaG3vLsgW5CfSu1Y2ui9q+bg==}
+
+  '@snack-uikit/slider@0.3.37':
+    resolution: {integrity: sha512-irx6OOwpG+xa8KP9BMl6ZnpBtTJKRN/aa6lfdwEDjdARDGMi6UT7ItyTA97sQRug4WE2/+b2cYf+ZyiqKf/00Q==}
 
   '@snack-uikit/slider@0.3.40':
     resolution: {integrity: sha512-ea142lNx7CaGlqJV1Ug5Lu5bI81U6spt8cO1AxZIINGPQmcowgVUatXngVqGzjCcTXYOiXt7qjFUWr2/aj5+Mg==}
@@ -5147,6 +5264,9 @@ packages:
 
   '@snack-uikit/tag@0.15.19':
     resolution: {integrity: sha512-KD2UNWi5G+hFv3ZfHWbkKqYaEPDEoP3ahIvItuhZPjHt733Xnmy0P29ksJce+ZXZkaB+SrLv/kHNX1M+OkTNOw==}
+
+  '@snack-uikit/tag@0.15.21':
+    resolution: {integrity: sha512-W/UHsshbU/hNokNI/brRfG6xxRiN7xjqgOW8Sa9blounRaTo6ayOvCN0RMf9hzySOjkf9Ks0fhfi+16takr2QA==}
 
   '@snack-uikit/tag@0.15.23':
     resolution: {integrity: sha512-RUaTsnwbzcGzE95TmaMKmx2gFoDojK4MX/SfGURL9410kaxq9IJ5AGIBZ/Oi2cVytqJplutfuQfCrwCVexARwQ==}
@@ -5187,6 +5307,9 @@ packages:
   '@snack-uikit/tooltip@0.18.13':
     resolution: {integrity: sha512-9klC0WyxGMhSGreJyEhFQa82zNhPvQu07/QMLX7V4ICnE6sxWb3eKUledxRpfxv4NbbsXvRGvvRif6a3jBTK4w==}
 
+  '@snack-uikit/tooltip@0.18.14':
+    resolution: {integrity: sha512-qH3DGHyNhc8OqVXbnTmJxCWbAv5znlp5PxoLu8hhUBhC6oKpdO+xcdsZgBlfdk3tfD54q6T7Fd2q1AHQXx+gYw==}
+
   '@snack-uikit/tooltip@0.18.16':
     resolution: {integrity: sha512-aN6gmZSLTKDt7w4MezBcRUKAtP6zmxuJmZ81zyM5Xr9CzUAnEXoC+jHZsj/OuTTEzXCB7dbzSS3MQme+91AOTg==}
 
@@ -5201,6 +5324,9 @@ packages:
 
   '@snack-uikit/truncate-string@0.7.12':
     resolution: {integrity: sha512-ntMtSciA7x2pxv2NhTGKqw+ZthSGj2fRLvXOND/mGXb6FniS9feKUVHxJ+mWlcT5M/xeWEWn/eblnmQXFyX1gQ==}
+
+  '@snack-uikit/truncate-string@0.7.13':
+    resolution: {integrity: sha512-s1fx2ONskcwBeqL0E7NQ9P+lozSBSa4vxw27PnQ0OXFMzbiIkjR0lJd3D6VGk7mTNxvwl9qG85MEZOl7kZyUFA==}
 
   '@snack-uikit/truncate-string@0.7.15':
     resolution: {integrity: sha512-r5he9isH/vTCLfI2Gkn8i8doHhAC43dRCgXfmVPFX9Zy2dOFHhO7sAZmHTb4xCkwwfcywOtSUm8AXgnFPyCB4A==}
@@ -5217,8 +5343,14 @@ packages:
   '@snack-uikit/typography@0.8.13':
     resolution: {integrity: sha512-63ALaKVNqcPpybMIcoeycXVWRLW9oPXNdPoiQsA3VDI8oO2u/U+GeBCgBD5qPH9bM0oUfPf6Lqtv/hJGXzqoMg==}
 
+  '@snack-uikit/typography@0.8.4':
+    resolution: {integrity: sha512-FvTZHNVmX63HXfgofKh8qiUT19k5u3hl3f/+v6Q5gaV8lGRx1oc5We57YiTo575R8sC6jYfMNdUf/BuK/ujvGQ==}
+
   '@snack-uikit/typography@1.0.1':
     resolution: {integrity: sha512-glq66l6GCJjG0ZsKSl8YKs9ckReVbDwS+TorpTh+eKtFTfPvJX+OnpSmtOaEO2uP0yzVlDIseyjux8wzBClbYg==}
+
+  '@snack-uikit/utils@3.7.0':
+    resolution: {integrity: sha512-ZOBpzjbyYxRQZUN3+S0XiIz0ebd0w3KF8QWGFE22jc3GM8H9pHykln2oz0odqPrHPv8ip6Lkkd+LHKD5Rxj5yg==}
 
   '@snack-uikit/utils@4.0.0':
     resolution: {integrity: sha512-u+NGDWLMU+zcCC3sBJ+rmMDpMSVw4Z+VLj+cnf2hHHMNtY1xI4yTnuyZ0AMSxoOi2LXUTwtttYCS7/MoRjq/3A==}
@@ -14255,7 +14387,7 @@ snapshots:
       '@vitest/eslint-plugin': 1.6.9(eslint@9.39.4)(typescript@5.9.3)(vitest@4.1.12(@types/node@22.8.1)(jsdom@27.4.0)(vite@8.3.8(@types/node@22.8.1)(esbuild@0.25.12)(less@4.8.1)(sass@1.97.3)(stylus@0.62.0)(terser@5.51.3)(yaml@2.9.1)))
       eslint: 9.39.4
       eslint-config-prettier: 10.1.8(eslint@9.39.4)
-      eslint-import-resolver-typescript: 4.4.4(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint@9.39.4))(eslint@9.39.4)
+      eslint-import-resolver-typescript: 4.4.4(eslint-plugin-import@2.32.0)(eslint@9.39.4)
       eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint-import-resolver-typescript@4.4.4)(eslint@9.39.4)
       eslint-plugin-jsx-a11y: 6.10.2(eslint@9.39.4)
       eslint-plugin-no-only-tests: 3.3.0
@@ -15821,6 +15953,22 @@ snapshots:
       - react
       - react-dom
 
+  '@snack-uikit/calendar@0.13.20(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/button': 0.19.18(react@18.2.0)
+      '@snack-uikit/divider': 3.2.12(react@18.2.0)
+      '@snack-uikit/icons': 0.27.7
+      '@snack-uikit/list': 0.33.1(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/locale': 1.0.1
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+      uncontrollable: 8.0.4(react@18.2.0)
+      weekstart: 2.0.0
+    transitivePeerDependencies:
+      - '@types/react'
+      - react
+      - react-dom
+
   '@snack-uikit/calendar@0.14.3(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@snack-uikit/button': 0.19.19(react@18.2.0)
@@ -15890,6 +16038,19 @@ snapshots:
       - '@types/react'
       - react
       - react-dom
+
+  '@snack-uikit/carousel@0.6.11(@types/react@18.2.79)(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/icons': 0.27.7
+      '@snack-uikit/pagination': 0.10.24(react@18.2.0)
+      '@snack-uikit/utils': 4.0.1(react@18.2.0)
+      classnames: 2.5.1
+      lodash.debounce: 4.0.8
+      merge-refs: 1.3.0(@types/react@18.2.79)
+      uncontrollable: 8.0.4(react@18.2.0)
+    transitivePeerDependencies:
+      - '@types/react'
+      - react
 
   '@snack-uikit/carousel@1.0.1(@types/react@18.2.79)(react@18.2.0)':
     dependencies:
@@ -15962,6 +16123,20 @@ snapshots:
       monaco-yaml: 5.5.1(monaco-editor@0.55.1)
     transitivePeerDependencies:
       - monaco-editor
+      - react
+      - react-dom
+
+  '@snack-uikit/color-picker@0.3.56(@snack-uikit/locale@1.0.1)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/button': 0.19.18(react@18.2.0)
+      '@snack-uikit/icons': 0.27.7
+      '@snack-uikit/input-private': 4.8.9(react@18.2.0)
+      '@snack-uikit/locale': 1.0.1
+      '@snack-uikit/segmented-control': 0.6.21(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+      react-colorful: 5.6.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+    transitivePeerDependencies:
       - react
       - react-dom
 
@@ -16090,6 +16265,15 @@ snapshots:
       - react
       - react-dom
 
+  '@snack-uikit/dropdown@0.5.7(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/popover-private': 0.15.7(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+    transitivePeerDependencies:
+      - react
+      - react-dom
+
   '@snack-uikit/dropdown@0.5.8(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@snack-uikit/popover-private': 0.15.8(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -16105,6 +16289,36 @@ snapshots:
       '@snack-uikit/utils': 5.0.0(react@18.2.0)
       classnames: 2.5.1
     transitivePeerDependencies:
+      - react
+      - react-dom
+
+  '@snack-uikit/fields@0.56.1(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/button': 0.19.18(react@18.2.0)
+      '@snack-uikit/calendar': 0.13.20(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/color-picker': 0.3.56(@snack-uikit/locale@1.0.1)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/divider': 3.2.12(react@18.2.0)
+      '@snack-uikit/dropdown': 0.5.6(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/icons': 0.27.7
+      '@snack-uikit/input-private': 4.8.9(react@18.2.0)
+      '@snack-uikit/list': 0.33.1(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/locale': 1.0.1
+      '@snack-uikit/scroll': 0.11.0(react@18.2.0)
+      '@snack-uikit/skeleton': 0.6.11(react@18.2.0)
+      '@snack-uikit/slider': 0.3.37(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/tag': 0.15.19(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/tooltip': 0.18.13(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/truncate-string': 0.7.12(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+      copy-to-clipboard: 3.3.3
+      decimal.js: 10.6.0
+      fuzzy-search: 3.2.1
+      merge-refs: 1.3.0(@types/react@18.2.79)
+      react-textarea-autosize: 8.5.3(@types/react@18.2.79)(react@18.2.0)
+      uncontrollable: 8.0.4(react@18.2.0)
+    transitivePeerDependencies:
+      - '@types/react'
       - react
       - react-dom
 
@@ -16182,6 +16396,13 @@ snapshots:
   '@snack-uikit/icon-predefined@0.7.12(react@18.2.0)':
     dependencies:
       '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+    transitivePeerDependencies:
+      - react
+
+  '@snack-uikit/icon-predefined@0.7.3(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/utils': 3.7.0(react@18.2.0)
       classnames: 2.5.1
     transitivePeerDependencies:
       - react
@@ -16283,6 +16504,15 @@ snapshots:
     dependencies:
       '@snack-uikit/truncate-string': 0.7.11(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@snack-uikit/utils': 4.0.1(react@18.2.0)
+      classnames: 2.5.1
+    transitivePeerDependencies:
+      - react
+      - react-dom
+
+  '@snack-uikit/link@0.18.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/truncate-string': 0.7.13(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
       classnames: 2.5.1
     transitivePeerDependencies:
       - react
@@ -16464,6 +16694,24 @@ snapshots:
       - react
       - react-dom
 
+  '@snack-uikit/modal@0.20.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/button': 0.19.19(react@18.2.0)
+      '@snack-uikit/icon-predefined': 0.7.12(react@18.2.0)
+      '@snack-uikit/icons': 0.27.7
+      '@snack-uikit/link': 0.18.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/loaders': 0.9.11(react@18.2.0)
+      '@snack-uikit/scroll': 0.11.0(react@18.2.0)
+      '@snack-uikit/tooltip': 0.18.14(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/truncate-string': 0.7.13(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/typography': 0.8.13(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+      react-modal: 3.16.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+    transitivePeerDependencies:
+      - react
+      - react-dom
+
   '@snack-uikit/modal@1.0.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@snack-uikit/button': 1.0.1(react@18.2.0)
@@ -16481,6 +16729,14 @@ snapshots:
     transitivePeerDependencies:
       - react
       - react-dom
+
+  '@snack-uikit/pagination@0.10.24(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/button': 0.19.17(react@18.2.0)
+      '@snack-uikit/icons': 0.27.7
+      '@snack-uikit/utils': 4.0.1(react@18.2.0)
+    transitivePeerDependencies:
+      - react
 
   '@snack-uikit/pagination@1.0.1(react@18.2.0)':
     dependencies:
@@ -16502,6 +16758,17 @@ snapshots:
       - react-dom
 
   '@snack-uikit/popover-private@0.15.6(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@floating-ui/react': 0.26.24(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+      react-is: 18.2.0
+      uncontrollable: 8.0.4(react@18.2.0)
+    transitivePeerDependencies:
+      - react
+      - react-dom
+
+  '@snack-uikit/popover-private@0.15.7(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@floating-ui/react': 0.26.24(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@snack-uikit/utils': 4.0.2(react@18.2.0)
@@ -16681,6 +16948,17 @@ snapshots:
       - react
       - react-dom
 
+  '@snack-uikit/segmented-control@0.6.21(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/counter': 0.8.12(react@18.2.0)
+      '@snack-uikit/truncate-string': 0.7.12(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+      uncontrollable: 8.0.4(react@18.2.0)
+    transitivePeerDependencies:
+      - react
+      - react-dom
+
   '@snack-uikit/segmented-control@0.6.24(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@snack-uikit/counter': 0.8.12(react@18.2.0)
@@ -16721,6 +16999,16 @@ snapshots:
     dependencies:
       '@snack-uikit/tooltip': 0.18.12(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@snack-uikit/utils': 4.0.1(react@18.2.0)
+      classnames: 2.5.1
+      rc-slider: 10.5.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+    transitivePeerDependencies:
+      - react
+      - react-dom
+
+  '@snack-uikit/slider@0.3.37(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/tooltip': 0.18.13(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
       classnames: 2.5.1
       rc-slider: 10.5.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
     transitivePeerDependencies:
@@ -16878,6 +17166,18 @@ snapshots:
       - react
       - react-dom
 
+  '@snack-uikit/tag@0.15.21(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/dropdown': 0.5.7(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/icons': 0.27.7
+      '@snack-uikit/scroll': 0.11.0(react@18.2.0)
+      '@snack-uikit/tooltip': 0.18.14(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+    transitivePeerDependencies:
+      - react
+      - react-dom
+
   '@snack-uikit/tag@0.15.23(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@snack-uikit/dropdown': 0.5.8(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -17026,6 +17326,17 @@ snapshots:
       - react
       - react-dom
 
+  '@snack-uikit/tooltip@0.18.14(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/icons': 0.27.7
+      '@snack-uikit/popover-private': 0.15.7(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+      uncontrollable: 8.0.4(react@18.2.0)
+    transitivePeerDependencies:
+      - react
+      - react-dom
+
   '@snack-uikit/tooltip@0.18.16(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@snack-uikit/icons': 0.27.8
@@ -17089,6 +17400,16 @@ snapshots:
       - react
       - react-dom
 
+  '@snack-uikit/truncate-string@0.7.13(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/tooltip': 0.18.14(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/utils': 4.0.2(react@18.2.0)
+      classnames: 2.5.1
+      lodash.throttle: 4.1.1
+    transitivePeerDependencies:
+      - react
+      - react-dom
+
   '@snack-uikit/truncate-string@0.7.15(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@snack-uikit/tooltip': 0.18.16(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -17130,10 +17451,24 @@ snapshots:
     transitivePeerDependencies:
       - react
 
+  '@snack-uikit/typography@0.8.4(react@18.2.0)':
+    dependencies:
+      '@snack-uikit/utils': 3.7.0(react@18.2.0)
+      classnames: 2.5.1
+    transitivePeerDependencies:
+      - react
+
   '@snack-uikit/typography@1.0.1(react@18.2.0)':
     dependencies:
       '@snack-uikit/utils': 5.0.0(react@18.2.0)
       classnames: 2.5.1
+    transitivePeerDependencies:
+      - react
+
+  '@snack-uikit/utils@3.7.0(react@18.2.0)':
+    dependencies:
+      react-swipeable: 7.0.2(react@18.2.0)
+      uncontrollable: 8.0.4(react@18.2.0)
     transitivePeerDependencies:
       - react
 
@@ -20592,7 +20927,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-import-resolver-typescript@4.4.4(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint@9.39.4))(eslint@9.39.4):
+  eslint-import-resolver-typescript@4.4.4(eslint-plugin-import@2.32.0)(eslint@9.39.4):
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       eslint: 9.39.4
@@ -20607,14 +20942,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-module-utils@2.14.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint-import-resolver-node@0.3.10)(eslint-import-resolver-typescript@4.4.4(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint@9.39.4))(eslint@9.39.4))(eslint@9.39.4):
+  eslint-module-utils@2.14.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint-import-resolver-node@0.3.10)(eslint-import-resolver-typescript@4.4.4)(eslint@9.39.4):
     dependencies:
       debug: 3.2.7
     optionalDependencies:
       '@typescript-eslint/parser': 8.53.1(eslint@9.39.4)(typescript@5.9.3)
       eslint: 9.39.4
       eslint-import-resolver-node: 0.3.10
-      eslint-import-resolver-typescript: 4.4.4(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint@9.39.4))(eslint@9.39.4)
+      eslint-import-resolver-typescript: 4.4.4(eslint-plugin-import@2.32.0)(eslint@9.39.4)
     transitivePeerDependencies:
       - supports-color
 
@@ -20629,7 +20964,7 @@ snapshots:
       doctrine: 2.1.0
       eslint: 9.39.4
       eslint-import-resolver-node: 0.3.10
-      eslint-module-utils: 2.14.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint-import-resolver-node@0.3.10)(eslint-import-resolver-typescript@4.4.4(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint@9.39.4))(eslint@9.39.4))(eslint@9.39.4)
+      eslint-module-utils: 2.14.0(@typescript-eslint/parser@8.53.1(eslint@9.39.4)(typescript@5.9.3))(eslint-import-resolver-node@0.3.10)(eslint-import-resolver-typescript@4.4.4)(eslint@9.39.4)
       hasown: 2.0.4
       is-core-module: 2.18.0
       is-glob: 4.0.3

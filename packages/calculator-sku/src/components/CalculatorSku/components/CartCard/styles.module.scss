@@ -1,0 +1,12 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.card {
+  display: flex;
+  align-items: flex-start;
+  gap: stv.$dimension-1m;
+}
+
+.cardHeader {
+  flex: 1 0 0;
+  min-width: 0;
+}

@@ -1,0 +1,41 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.form {
+  display: flex;
+  flex: 1 0 0;
+  min-width: 0;
+  flex-direction: column;
+  gap: stv.$dimension-4m;
+}
+
+.calculation {
+  width: 384px;
+  flex-shrink: 0;
+  position: sticky;
+  top: var(--calculator-sku-sticky-top, 0);
+}
+
+.calculator {
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  gap: stv.$dimension-4m;
+
+  /* stylelint-disable-next-line declaration-property-value-allowed-list */
+  z-index: 0;
+  position: relative;
+
+  color: stv.$sys-neutral-text-main;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    flex-direction: column;
+    gap: stv.$dimension-2m;
+
+    .form,
+    .calculation {
+      width: 100%;
+      position: static;
+    }
+  }
+}

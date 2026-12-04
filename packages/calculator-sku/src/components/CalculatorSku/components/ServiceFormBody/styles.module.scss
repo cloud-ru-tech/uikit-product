@@ -1,0 +1,10 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.body {
+  padding: stv.$dimension-4m;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    padding: stv.$dimension-2m;
+  }
+}

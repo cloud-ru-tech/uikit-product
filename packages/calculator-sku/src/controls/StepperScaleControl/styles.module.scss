@@ -1,0 +1,15 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.stepperField {
+  display: flex;
+  flex-direction: column;
+  gap: stv.$dimension-050m;
+}
+
+.stepperScale {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 stv.$dimension-1m;
+  color: stv.$sys-neutral-text-support;
+}

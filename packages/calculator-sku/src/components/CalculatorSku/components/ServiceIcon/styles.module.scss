@@ -1,0 +1,19 @@
+.image {
+  flex-shrink: 0;
+  object-fit: contain;
+
+  &[data-size='s'] {
+    width: 20px;
+    height: 20px;
+  }
+
+  &[data-size='m'] {
+    width: 24px;
+    height: 24px;
+  }
+
+  &[data-size='l'] {
+    width: 32px;
+    height: 32px;
+  }
+}

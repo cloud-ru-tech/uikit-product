@@ -167,6 +167,9 @@
       "path": "./site-layout/tsconfig.esm.json"
     },
     {
+      "path": "./calculator-sku/tsconfig.esm.json"
+    },
+    {
       "path": "./site-footer/tsconfig.esm.json"
     },
     {

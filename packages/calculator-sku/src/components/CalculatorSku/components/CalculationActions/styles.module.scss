@@ -1,0 +1,6 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.actions {
+  display: flex;
+  gap: stv.$dimension-1m;
+}

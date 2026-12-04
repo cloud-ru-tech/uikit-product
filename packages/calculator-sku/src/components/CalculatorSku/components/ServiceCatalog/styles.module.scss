@@ -1,0 +1,39 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.modal {
+  /* stylelint-disable-next-line declaration-no-important */
+  width: 1298px !important;
+
+  max-width: calc(100dvw - 2 * stv.$dimension-3m);
+
+  color: stv.$sys-neutral-text-main;
+}
+
+.card {
+  width: 280px;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: stv.$dimension-2m;
+  min-height: 400px;
+  padding-bottom: stv.$dimension-3m;
+  align-content: flex-start;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    min-height: inherit;
+
+    .card {
+      width: 100%;
+      height: inherit;
+    }
+  }
+}
+
+.empty {
+  @include stv.composite-var(stv.$sans-body-m);
+
+  color: stv.$sys-neutral-text-light;
+}

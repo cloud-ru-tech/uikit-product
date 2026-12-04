@@ -1,0 +1,78 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.calculation {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  background-color: stv.$sys-neutral-background1-level;
+  color: stv.$sys-neutral-text-main;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: stv.$dimension-2m;
+  padding: stv.$dimension-4m;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    flex-direction: column;
+    align-items: stretch;
+    padding: stv.$dimension-2m;
+  }
+}
+
+.title {
+  flex: 1 0 0;
+  min-width: 0;
+}
+
+.scroll {
+  max-height: 320px;
+}
+
+.cart {
+  display: flex;
+  flex-direction: column;
+  gap: stv.$dimension-1m;
+  padding: stv.$dimension-4m;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    padding: stv.$dimension-2m;
+  }
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: stv.$dimension-2m;
+  padding: stv.$dimension-4m;
+
+  &[data-layout-type='mobile'],
+  &[data-layout-type='tablet'] {
+    padding: stv.$dimension-2m;
+  }
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.caption {
+  color: stv.$sys-neutral-text-light;
+}
+
+.total {
+  display: flex;
+  align-items: center;
+  gap: stv.$dimension-1m;
+  overflow: hidden;
+}
+
+.totalValue {
+  min-width: 0;
+}

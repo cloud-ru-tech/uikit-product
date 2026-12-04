@@ -1,0 +1,20 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: stv.$dimension-2m;
+}
+
+.toggleLabel {
+  color: stv.$sys-neutral-text-main;
+}
+
+.tipWrapper {
+  display: inline-flex;
+  align-items: center;
+  height: stv.$sans-body-m-line-height;
+  padding-left: stv.$dimension-050m;
+  vertical-align: top;
+}

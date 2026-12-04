@@ -1,0 +1,25 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.blockTitle {
+  color: stv.$sys-neutral-text-main;
+}
+
+.requiredBlock {
+  display: flex;
+  flex-direction: column;
+  gap: stv.$dimension-2m;
+}
+
+.toggleCard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: stv.$space-accordion-collapse-block-title-gap;
+  padding: stv.$dimension-2m;
+  padding-right: calc(
+    #{stv.$dimension-2m} + #{stv.$size-button-xs} + #{stv.$space-accordion-collapse-block-title-function-layout}
+  );
+  background-color: stv.$sys-neutral-background1-level;
+  border-radius: stv.$radius-accordion-collapse-block-primary-round;
+  outline: stv.$border-width-accordion-collapse-block-primary solid stv.$sys-neutral-decor-default;
+}

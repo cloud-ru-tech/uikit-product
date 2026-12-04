@@ -1,0 +1,8 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.service {
+  display: flex;
+  flex-direction: column;
+  background-color: stv.$sys-neutral-background1-level;
+  color: stv.$sys-neutral-text-main;
+}

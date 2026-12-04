@@ -1,0 +1,7 @@
+@use '@cloud-ru/figma-tokens-cloud-platform/build/scss/styles-theme-variables' as stv;
+
+.collapseContent {
+  display: flex;
+  flex-direction: column;
+  gap: stv.$dimension-2m;
+}

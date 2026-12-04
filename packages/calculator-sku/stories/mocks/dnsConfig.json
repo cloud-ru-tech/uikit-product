@@ -1,0 +1,213 @@
+{
+    "success": true,
+    "lang": "ru",
+    "resultCode": "001",
+    "data": {
+        "resources": [
+            {
+                "id": "0ea59415-a8b2-4731-8cef-23d209a25068",
+                "product_id": "a3ac6513-10a6-4119-8632-18209537539d",
+                "name": "Запросы к доменной зоне",
+                "int_name": "cdns_zone_query",
+                "instance_count_min": 1,
+                "instance_count_max": 1,
+                "quantity_min": 100,
+                "quantity_max": 9999900,
+                "quantity_default": 100,
+                "required": true,
+                "display_order": 2,
+                "characteristics": [
+                    {
+                        "id": "2064d435-f66a-4504-8f6c-3dcd6029eeb4",
+                        "name": "Тип запросов",
+                        "description": "Тип запросов",
+                        "display_order": 1,
+                        "required": true,
+                        "value_kind": "VALUE_KIND_STRING",
+                        "int_name": "cdns_zone_query_type",
+                        "public_ui_description": "test-1"
+                    }
+                ],
+                "sku_list": [
+                    {
+                        "id": "a6df1f9d-4125-4660-a217-67c2ea1664c9",
+                        "characteristic_values": [
+                            {
+                                "characteristic_id": "2064d435-f66a-4504-8f6c-3dcd6029eeb4",
+                                "value": {
+                                    "kind": "VALUE_KIND_STRING",
+                                    "string_value": "public_domain_zone"
+                                },
+                                "description": "Запросы к публичным доменным зонам",
+                                "public_ui_description": "test"
+                            }
+                        ],
+                        "resource_spec_code": "cdns.cdns_zone_query#public"
+                    },
+                    {
+                        "id": "ef207387-9217-4b80-bfb2-e08b458ebbdb",
+                        "characteristic_values": [
+                            {
+                                "characteristic_id": "2064d435-f66a-4504-8f6c-3dcd6029eeb4",
+                                "value": {
+                                    "kind": "VALUE_KIND_STRING",
+                                    "string_value": "external_domain_zone"
+                                },
+                                "description": "Запросы к внешним доменным зонам",
+                                "public_ui_description": ""
+                            }
+                        ],
+                        "resource_spec_code": "cdns.cdns_zone_query#external"
+                    }
+                ]
+            },
+            {
+                "id": "e65ee5b9-7a6c-4442-9925-6152234b52bb",
+                "product_id": "a3ac6513-10a6-4119-8632-18209537539d",
+                "name": "Доменная зона",
+                "int_name": "cdns_zone",
+                "instance_count_min": 1,
+                "instance_count_max": 1,
+                "quantity_min": 0,
+                "required": true,
+                "display_order": 1,
+                "characteristics": [
+                    {
+                        "id": "90d8aeab-f5fe-4cba-97a7-c0774df5e597",
+                        "name": "Тип услуги",
+                        "description": "Тип услуги",
+                        "display_order": 1,
+                        "required": true,
+                        "value_kind": "VALUE_KIND_STRING",
+                        "int_name": "cdns_zone_type",
+                        "public_ui_description": ""
+                    }
+                ],
+                "sku_list": [
+                    {
+                        "id": "b09df19d-121a-47ff-bf14-ea6515657229",
+                        "characteristic_values": [
+                            {
+                                "characteristic_id": "90d8aeab-f5fe-4cba-97a7-c0774df5e597",
+                                "value": {
+                                    "kind": "VALUE_KIND_STRING",
+                                    "string_value": "public"
+                                },
+                                "description": "Публичная зона",
+                                "public_ui_description": ""
+                            }
+                        ],
+                        "resource_spec_code": "cdns.cdns_zone#public"
+                    },
+                    {
+                        "id": "f7f4f974-9800-4794-9527-9796ff0d80ce",
+                        "characteristic_values": [
+                            {
+                                "characteristic_id": "90d8aeab-f5fe-4cba-97a7-c0774df5e597",
+                                "value": {
+                                    "kind": "VALUE_KIND_STRING",
+                                    "string_value": "private"
+                                },
+                                "description": "Приватная зона",
+                                "public_ui_description": ""
+                            }
+                        ],
+                        "resource_spec_code": "cdns.cdns_zone#private"
+                    }
+                ]
+            }
+        ],
+        "rules": [
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "cdns_zone",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "cdns_zone_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "public"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "cdns_zone_query",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "cdns_zone_query_type"
+                        },
+                        "value_setup": {
+                            "value": {
+                                "kind": "VALUE_KIND_STRING",
+                                "string_value": "public_domain_zone"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "cdns_zone",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "cdns_zone_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "private"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "cdns_zone_query",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "cdns_zone_query_type"
+                        },
+                        "value_setup": {
+                            "value": {
+                                "kind": "VALUE_KIND_STRING",
+                                "string_value": "private_domain_zone"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "conditions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "cdns_zone",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "cdns_zone_type"
+                        },
+                        "value": {
+                            "kind": "VALUE_KIND_STRING",
+                            "string_value": "DNS-сервер"
+                        }
+                    }
+                ],
+                "actions": [
+                    {
+                        "resource_attribute": {
+                            "resource_int_name": "cdns_zone_query",
+                            "attribute_kind": "ATTRIBUTE_KIND_CHARACTERISTIC",
+                            "characteristic_int_name": "cdns_zone_query_type"
+                        },
+                        "value_setup": {
+                            "value": {
+                                "kind": "VALUE_KIND_STRING",
+                                "string_value": "external_domain_zone"
+                            }
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}
