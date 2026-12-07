@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# 2.1.0 (2026-12-07)
+
+
+### Features
+
+* **SITE-12579:** add service status link to site footer ([e459330](https://github.com/cloud-ru-tech/uikit-product/commit/e459330cd7f5bd0d331470bb0be8dce73e6cea02))
+
+
+
+
+
 ## 2.0.4 (2026-11-30)
 
 **Note:** Version bump only for package @cloud-ru/uikit-product-site-footer
