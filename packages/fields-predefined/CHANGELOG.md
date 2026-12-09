@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 4.0.5 (2026-12-09)
+
+
+### Bug Fixes
+
+* **GIGAID-1249:** fieldPhone autofocus fix ([4919624](https://github.com/cloud-ru-tech/uikit-product/commit/4919624cb5d8d0975eaaef6a226177030660e243))
+
+
+
+
+
 ## 4.0.4 (2026-11-30)
 
 **Note:** Version bump only for package @cloud-ru/uikit-product-fields-predefined
