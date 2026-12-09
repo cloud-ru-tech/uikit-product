@@ -1,12 +1,21 @@
 import cn from 'classnames';
 import mergeRefs from 'merge-refs';
-import { ClipboardEventHandler, forwardRef, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  ClipboardEventHandler,
+  FocusEventHandler,
+  forwardRef,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
 import { useIMask } from 'react-imask';
 
 import { AdaptiveDroplist } from '@cloud-ru/uikit-product-mobile-dropdown';
 import { AdaptiveFieldText, FieldTextProps } from '@cloud-ru/uikit-product-mobile-fields';
 import { WithLayoutType } from '@cloud-ru/uikit-product-utils';
-import { useValueControl } from '@snack-uikit/utils';
+import { isBrowser, useValueControl } from '@snack-uikit/utils';
 
 import { PLACEHOLDER_CHAR } from './constants';
 import { useCountries } from './hooks';
@@ -49,6 +58,7 @@ export const FieldPhone = forwardRef<HTMLInputElement, FieldPhoneProps>(
       showClearButton = true,
       searchPlaceholder,
       onPaste,
+      onFocus,
       className,
       scrollList,
       options: optionsProp,
@@ -59,6 +69,8 @@ export const FieldPhone = forwardRef<HTMLInputElement, FieldPhoneProps>(
     const [open, setOpen] = useState(false);
 
     const localRef = useRef<HTMLInputElement>(null);
+
+    const pendingFocusRef = useRef<HTMLInputElement | null>(null);
 
     const options = useCountries(optionsProp);
     const isOnlyOneCountryAvailable = options.length === 1;
@@ -112,6 +124,7 @@ export const FieldPhone = forwardRef<HTMLInputElement, FieldPhoneProps>(
 
     const {
       ref: iMaskRef,
+      maskRef: phoneMaskRef,
       value: iMaskValue,
       setValue,
       unmaskedValue,
@@ -160,6 +173,43 @@ export const FieldPhone = forwardRef<HTMLInputElement, FieldPhoneProps>(
 
     const updateMaskView = (value?: string) => {
       setValue(value?.replaceAll(/\w/g, ' ') ?? '');
+    };
+
+    // При autoFocus первая попытка может произойти до установки маски.
+    const alignFocusCursor = useCallback(() => {
+      const input = pendingFocusRef.current;
+      const mask = phoneMaskRef.current;
+
+      if (!input) return;
+
+      if (localRef.current !== input || input.ownerDocument.activeElement !== input) {
+        pendingFocusRef.current = null;
+        return;
+      }
+
+      if (!mask || input.value !== mask.displayValue || iMaskValue !== mask.value) {
+        return;
+      }
+
+      mask.alignCursorFriendly();
+      pendingFocusRef.current = null;
+    }, [iMaskValue, phoneMaskRef]);
+
+    // После успешной коррекции pendingFocusRef пуст: ввод курсор не переставляет.
+    useEffect(() => {
+      if (!pendingFocusRef.current) return;
+
+      const frameId = requestAnimationFrame(alignFocusCursor);
+      return () => cancelAnimationFrame(frameId);
+    }, [alignFocusCursor]);
+
+    const handleFocus: FocusEventHandler<HTMLInputElement> = event => {
+      pendingFocusRef.current = event.currentTarget;
+      onFocus?.(event);
+
+      if (isBrowser()) {
+        requestAnimationFrame(alignFocusCursor);
+      }
     };
 
     const handlePaste: ClipboardEventHandler<HTMLInputElement> = e => {
@@ -223,6 +273,7 @@ export const FieldPhone = forwardRef<HTMLInputElement, FieldPhoneProps>(
         value={iMaskValue}
         onChange={handleChange}
         onPaste={handlePaste}
+        onFocus={handleFocus}
         showClearButton={showClear}
         prefix={country?.content.caption}
         button={
