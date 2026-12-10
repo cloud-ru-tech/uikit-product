@@ -1,5 +1,29 @@
-.authAvatar {
-  cursor: pointer;
+@use '@cloud-ru/figma-tokens-web/build/scss/components/styles-tokens-element' as ste;
+
+.triggerIcon {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+  width: ste.$dimension-4m;
+  height: ste.$dimension-4m;
+
+  &[data-guest]::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1.5px dashed ste.$sys-neutral-text-light;
+    border-radius: 50%;
+  }
+}
+
+.counter {
+  position: absolute;
+  inset-block-start: calc(-1 * #{ste.$dimension-050m});
+  inset-inline-end: calc(-1 * #{ste.$dimension-050m});
 }
 
 .wrapper {
@@ -7,8 +31,18 @@
   padding: 4px 8px;
   /* stylelint-disable-next-line declaration-property-value-allowed-list */
   z-index: 5;
+
+  &[data-has-items] {
+    box-sizing: border-box;
+    width: 256px;
+    padding: 0;
+  }
 }
 
 .container {
   gap: 4px;
+}
+
+.profilePopup {
+  --box-shadow-elevation-level3: inset 0 0 0 #{ste.$border-width-general-xs} #{ste.$sys-neutral-decor-default};
 }

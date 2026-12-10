@@ -1,5 +1,4 @@
-@use '@cloud-ru/figma-tokens-web/build/scss/components/styles-tokens-element'
-  as ste;
+@use '@cloud-ru/figma-tokens-web/build/scss/components/styles-tokens-element' as ste;
 
 .root {
   display: grid;
@@ -13,4 +12,15 @@
   overflow: hidden;
   white-space: nowrap;
   color: ste.$sys-neutral-text-main;
+}
+
+.menuRow {
+  box-sizing: border-box;
+  grid-template-columns: #{ste.$dimension-3m} minmax(0, 1fr);
+  min-height: ste.$dimension-4m;
+  padding: ste.$dimension-050m ste.$dimension-1m;
+
+  .text {
+    color: ste.$sys-graphite-text-main;
+  }
 }

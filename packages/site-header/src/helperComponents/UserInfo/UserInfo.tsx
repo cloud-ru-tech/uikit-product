@@ -9,13 +9,14 @@ type UserInfoProps = {
   userName: string;
   lastName: string;
   className?: string;
+  menuRow?: boolean;
 };
 
-export function UserInfo({ userName, lastName, className }: UserInfoProps) {
+export function UserInfo({ userName, lastName, className, menuRow }: UserInfoProps) {
   const fullName = `${userName} ${lastName}`;
 
   return (
-    <div className={cn(styles.root, className)}>
+    <div className={cn(styles.root, className, menuRow && styles.menuRow)}>
       <Avatar name={fullName} size='xs' showTwoSymbols appearance='green' />
       <Typography tag='div' size='s' purpose='body' family='sans' className={styles.text}>
         {fullName}

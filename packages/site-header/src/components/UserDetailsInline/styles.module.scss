@@ -1,9 +1,18 @@
-@use '@cloud-ru/figma-tokens-web/build/scss/components/styles-tokens-element'
-  as ste;
+@use '@cloud-ru/figma-tokens-web/build/scss/components/styles-tokens-element' as ste;
 
 .userAuthContent {
   display: flex;
   align-items: start;
   flex-direction: column;
   gap: 8px;
+}
+
+.profileMenu {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.accountLabel {
+  --sys-neutral-text-main: #{ste.$sys-graphite-text-main};
 }

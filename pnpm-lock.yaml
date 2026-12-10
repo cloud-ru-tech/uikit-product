@@ -2452,6 +2452,9 @@ importers:
       '@snack-uikit/button':
         specifier: 'catalog:'
         version: 1.0.1(react@18.2.0)
+      '@snack-uikit/counter':
+        specifier: 'catalog:'
+        version: 1.0.1(react@18.2.0)
       '@snack-uikit/divider':
         specifier: 'catalog:'
         version: 4.0.0(react@18.2.0)
@@ -2461,6 +2464,9 @@ importers:
       '@snack-uikit/link':
         specifier: 'catalog:'
         version: 1.0.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@snack-uikit/list':
+        specifier: 'catalog:'
+        version: 1.0.1(@snack-uikit/locale@1.0.1)(@types/react@18.2.79)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@snack-uikit/typography':
         specifier: 'catalog:'
         version: 1.0.1(react@18.2.0)

@@ -1,7 +1,10 @@
+import { action } from '@storybook/addon-actions';
 import { Meta, StoryFn, StoryObj } from '@storybook/react';
 
-import { ScalableRightSVG } from '@cloud-ru/uikit-product-icons';
+import { HistorySVG, ScalableRightSVG } from '@cloud-ru/uikit-product-icons';
 import { LAYOUT_TYPE } from '@cloud-ru/uikit-product-utils';
+import { Counter } from '@snack-uikit/counter';
+import type { BaseItemProps } from '@snack-uikit/list';
 
 import componentChangelog from '../CHANGELOG.md';
 import componentPackage from '../package.json';
@@ -130,4 +133,47 @@ export const userDetailsDropdown: StoryObj<UserDetailsDropdownProps> = {
     onClickExit: () => {},
     onClickDropdownContent: () => {},
   },
+};
+
+const profileItems: BaseItemProps[] = [
+  {
+    id: 'history',
+    content: { option: 'История заявок' },
+    beforeContent: <HistorySVG size={24} />,
+    afterContent: <Counter value={2} size='m' appearance='neutral' color='decor' />,
+    onClick: action('history'),
+  },
+  { id: 'bookmarks', content: { option: 'Закладки' }, onClick: action('bookmarks') },
+];
+
+const TemplateHeaderWithProfile: StoryFn<UserDetailsDropdownProps> = args => (
+  <SiteHeaderBasic
+    logo={{ logoLink: '/' }}
+    layoutType={LAYOUT_TYPE.Desktop}
+    mobileMenuOpen={false}
+    onSetMobileMenuOpen={action('mobile menu')}
+    rightContent={<UserDetailsDropdown {...args} />}
+  />
+);
+
+export const userDetailsWithHistory: StoryObj<UserDetailsDropdownProps> = {
+  render: TemplateHeaderWithProfile,
+  args: {
+    ...userDetailsDropdown.args,
+    items: profileItems,
+    counter: 2,
+  },
+};
+
+export const guestDetailsWithHistory: StoryObj<UserDetailsDropdownProps> = {
+  render: TemplateHeaderWithProfile,
+  args: {
+    items: profileItems,
+    counter: 2,
+  },
+};
+
+export const inlineDetailsWithItems: StoryObj<UserDetailsInlineProps> = {
+  render: TemplateUserDetailsInline,
+  args: { items: profileItems },
 };

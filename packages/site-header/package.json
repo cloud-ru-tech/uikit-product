@@ -45,9 +45,11 @@
     "@snack-uikit/alert": "catalog:",
     "@snack-uikit/avatar": "catalog:",
     "@snack-uikit/button": "catalog:",
+    "@snack-uikit/counter": "catalog:",
     "@snack-uikit/divider": "catalog:",
     "@snack-uikit/dropdown": "catalog:",
     "@snack-uikit/link": "catalog:",
+    "@snack-uikit/list": "catalog:",
     "@snack-uikit/typography": "catalog:",
     "classnames": "catalog:"
   },
