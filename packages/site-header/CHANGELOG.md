@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# 3.3.0 (2026-12-10)
+
+
+### Features
+
+* **SITE-12606:** support custom items in site header profile menus ([f162508](https://github.com/cloud-ru-tech/uikit-product/commit/f162508250bd762234882744a5608f552cdcb2b7))
+
+
+
+
+
 ## 3.2.1 (2026-11-30)
 
 **Note:** Version bump only for package @cloud-ru/uikit-product-site-header
