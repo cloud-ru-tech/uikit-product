@@ -82,6 +82,18 @@
   }
 }
 
+.content[data-with-page-action] {
+  &[data-layout-type='desktop'],
+  &[data-layout-type='desktopSmall'] {
+    justify-content: space-between;
+
+    .left {
+      flex: 0 1 calc((100% - #{ds.$dimension-4m}) / 2);
+      min-width: 0;
+    }
+  }
+}
+
 .leftContent {
   display: flex;
   flex-direction: column;

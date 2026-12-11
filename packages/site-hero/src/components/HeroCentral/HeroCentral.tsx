@@ -1,11 +1,12 @@
 import cn from 'classnames';
-import { useEffect, useRef, useState } from 'react';
+import { type ReactNode, useEffect, useRef, useState } from 'react';
 
 import { WithLayoutType, WithSupportProps } from '@cloud-ru/uikit-product-utils';
 import { Breadcrumbs, type Item } from '@snack-uikit/breadcrumbs';
 import { TooltipProps } from '@snack-uikit/tooltip';
 import { Typography } from '@snack-uikit/typography';
 
+import { HeroActionRow } from '../../helperComponents/HeroActionRow/HeroActionRow';
 import { AnchorMenu, AnchorTypeProps, HeroCentralButtons, HeroTooltip } from './helperComponents';
 import { HeroCentralButton } from './helperComponents/HeroCentralButtons';
 import styles from './styles.module.scss';
@@ -30,6 +31,8 @@ type HeroBlockProps = WithSupportProps<{
   anchorsTopPosition?: number;
   /** Текст подсказки */
   tooltipText?: string;
+  /** Действие страницы в верхней строке Hero */
+  pageAction?: ReactNode;
   /** Хлебные крошки */
   breadcrumbs: Item[];
   /** Расположение подсказки */
@@ -58,6 +61,7 @@ export function HeroCentral({
   anchors,
   anchorsTopPosition,
   breadcrumbs,
+  pageAction,
   layoutType,
   className,
   classNameImage,
@@ -101,7 +105,9 @@ export function HeroCentral({
             <img loading='lazy' src={backgroundImage[layoutType]} width={1408} height={436} alt='background' />
           </div>
           <div className={styles.wrapperContent} data-layout-type={layoutType}>
-            <Breadcrumbs size='xs' items={breadcrumbs} className={styles.breadcrumbs} />
+            <HeroActionRow action={pageAction}>
+              <Breadcrumbs size='xs' items={breadcrumbs} className={styles.breadcrumbs} />
+            </HeroActionRow>
 
             <div className={styles.content} data-layout-type={layoutType} data-without-anchors={!anchors || undefined}>
               <div className={styles.titles} data-layout-type={layoutType}>

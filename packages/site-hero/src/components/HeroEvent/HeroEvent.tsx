@@ -1,4 +1,5 @@
 import cn from 'classnames';
+import type { ReactNode } from 'react';
 
 import { UsersSVG } from '@cloud-ru/uikit-product-icons';
 import { Layout } from '@cloud-ru/uikit-product-site-layout';
@@ -8,6 +9,7 @@ import { PromoTag, PromoTagProps } from '@snack-uikit/promo-tag';
 
 import { HERO_COLORS } from '../../constants';
 import { HeroButtonProps, HeroEventButton, Place, PlaceProps } from '../../helperComponents';
+import { HeroActionRow } from '../../helperComponents/HeroActionRow/HeroActionRow';
 import { HeroColor } from '../../types';
 import { AUDIENCE_LABELS, FORMAT_LABELS } from './constants';
 import styles from './styles.module.scss';
@@ -33,6 +35,8 @@ export type HeroEventProps = WithSupportProps<{
   format?: Format;
   /** Аудитория, для которой проводится событие */
   audience?: Audience;
+  /** Действие страницы в верхней строке Hero */
+  pageAction?: ReactNode;
   /** Хлебные крошки для события */
   breadcrumbs: BreadcrumbsProps['items'];
   /** Настройки кнопки */
@@ -46,6 +50,7 @@ export function HeroEvent({
   className,
   title,
   breadcrumbs,
+  pageAction,
   backgroundColor = HERO_COLORS.NeutralBackground,
   category,
   format,
@@ -69,8 +74,14 @@ export function HeroEvent({
       data-section-background={backgroundColor}
     >
       <section className={styles.wrapper} data-layout-type={layoutType} {...extractSupportProps(rest)}>
-        <div className={styles.heroEvent} data-layout-type={layoutType}>
-          <Breadcrumbs size='xs' items={breadcrumbs} data-test-id='hero-event__breadcrumbs' />
+        <div
+          className={styles.heroEvent}
+          data-layout-type={layoutType}
+          data-with-page-action={Boolean(pageAction) || undefined}
+        >
+          <HeroActionRow action={pageAction}>
+            <Breadcrumbs size='xs' items={breadcrumbs} data-test-id='hero-event__breadcrumbs' />
+          </HeroActionRow>
 
           <div className={styles.content} data-layout-type={layoutType}>
             <div className={styles.left} data-layout-type={layoutType}>

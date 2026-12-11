@@ -1,4 +1,5 @@
 import cn from 'classnames';
+import type { ReactNode } from 'react';
 
 import { Layout } from '@cloud-ru/uikit-product-site-layout';
 import { RichText } from '@cloud-ru/uikit-product-site-rich-text';
@@ -8,12 +9,15 @@ import { ButtonFilled, ButtonFilledProps } from '@snack-uikit/button';
 import { Typography } from '@snack-uikit/typography';
 
 import { HERO_COLORS } from '../../constants';
+import { HeroActionRow } from '../../helperComponents/HeroActionRow/HeroActionRow';
 import { HeroColor } from '../../types';
 import styles from './styles.module.scss';
 import { getTitleTypographyProps } from './utils';
 
 export type HeroZeroProps = WithSupportProps<
   WithLayoutType<{
+    /** Действие страницы в верхней строке Hero */
+    pageAction?: ReactNode;
     /** Хлебные крошки */
     breadcrumbs: Item[];
     /** Название секции */
@@ -35,6 +39,7 @@ export type HeroZeroProps = WithSupportProps<
 
 export function HeroZero({
   breadcrumbs,
+  pageAction,
   title,
   description,
   layoutType,
@@ -55,7 +60,9 @@ export function HeroZero({
       <div className={cn(styles.heroZero, { [styles.withBottomPadding]: showBottomPadding })}>
         <div className={styles.contentLayout} data-layout-type={layoutType}>
           <div className={styles.contentText} data-layout-type={layoutType}>
-            <Breadcrumbs items={breadcrumbs} size='xs' />
+            <HeroActionRow action={pageAction}>
+              <Breadcrumbs items={breadcrumbs} size='xs' />
+            </HeroActionRow>
 
             <div className={styles.text} data-layout-type={layoutType} data-align={contentAlign}>
               <Typography family='sans' tag='h1' className={styles.title} {...getTitleTypographyProps(layoutType)}>

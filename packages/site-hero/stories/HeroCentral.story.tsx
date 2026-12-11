@@ -142,3 +142,11 @@ export const heroCentral: StoryObj<StoryProps> = {
     packageName: componentPackage.name,
   },
 };
+
+export const withPageAction: StoryObj<StoryProps> = {
+  ...heroCentral,
+  args: {
+    ...heroCentral.args,
+    pageAction: <button onClick={() => window.alert('Страница сохранена')}>Добавить в закладки</button>,
+  },
+};

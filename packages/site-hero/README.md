@@ -22,6 +22,7 @@ Hero blocks for Site
 | anchors | `AnchorTypeProps[]` | - | Якорное меню |
 | anchorsTopPosition | `number` | - | Отступ плавающего меню от верха viewport |
 | tooltipText | `string` | - | Текст подсказки |
+| pageAction | `ReactNode` | - | Действие страницы в верхней строке Hero |
 | tooltipPlacement | enum Placement: `"left"`, `"left-start"`, `"left-end"`, `"right"`, `"right-start"`, `"right-end"`, `"top"`, `"top-start"`, `"top-end"`, `"bottom"`, `"bottom-start"`, `"bottom-end"` | - | Расположение подсказки |
 | backgroundImage | `{ desktop: string; desktopSmall: string; tablet: string; mobile: string; }` | {   desktop: 'https://cdn.cloud.ru/backend/images/solutions/hero_preview_bg_desktop.webp',   desktopSmall: 'https://cdn.cloud.ru/backend/images/solutions/hero_preview_bg_desktop.webp',   tablet: 'https://cdn.cloud.ru/backend/images/solutions/hero_preview_bg_tablet.webp',   mobile: 'https://cdn.cloud.ru/backend/images/solutions/hero_preview_bg_mobile.webp', } | Фоновое изображение |
 ## HeroEvent
@@ -40,6 +41,7 @@ Hero blocks for Site
 | category | `PromoTagProps` | - | Категория события |
 | format | enum Format: `"online"`, `"offline"`, `"hybrid"` | - | Формат проведения события |
 | audience | enum Audience: `"it"`, `"students"`, `"business"` | - | Аудитория, для которой проводится событие |
+| pageAction | `ReactNode` | - | Действие страницы в верхней строке Hero |
 | participantCount | `number` | - | Количество регистраций |
 ## HeroZero
 ### Props
@@ -48,6 +50,7 @@ Hero blocks for Site
 | layoutType* | enum LayoutType: `"mobile"`, `"tablet"`, `"desktop"`, `"desktopSmall"` | - |  |
 | title* | `string` | - | Название секции |
 | breadcrumbs* | `Item[]` | - | Хлебные крошки |
+| pageAction | `ReactNode` | - | Действие страницы в верхней строке Hero |
 | description | `string` | - | Описание секции |
 | buttons | `[ButtonFilledProps, ButtonFilledProps?]` | - | Массив с настройками кнопок ButtonFilled |
 | showBottomPadding | `boolean` | true | Наличие нижнего паддинга |
@@ -64,6 +67,7 @@ Hero blocks for Site
 | title* | `string` | - | Заголовок продукта |
 | image | `string` | - | Ссылка на изображение |
 | video | `ReactNode \| VideoPlayerProps` | - | Видео |
+| pageAction | `ReactNode` | - | Действие страницы в верхней строке Hero |
 | tags | `Pick<TagSpecialProps, "text" \| "appearance" \| "tip">[]` | [] | Тэги |
 | platforms | `Platform[]` | [] | Платформы |
 | handlePlatformClick | `(e: MouseEvent<HTMLAnchorElement, MouseEvent>, platform: Platform) => void` | - | Обработка клика по платформе |

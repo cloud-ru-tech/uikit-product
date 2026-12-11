@@ -1,0 +1,14 @@
+@use '@cloud-ru/figma-tokens-web/build/scss/styles-theme-variables' as ds;
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: ds.$dimension-1m;
+  min-width: 0;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}

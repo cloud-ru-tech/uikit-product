@@ -1,5 +1,5 @@
 import cn from 'classnames';
-import { Fragment } from 'react';
+import { Fragment, type ReactNode } from 'react';
 
 import { ButtonPromoOutline, ButtonPromoOutlineProps } from '@cloud-ru/uikit-product-button-predefined';
 import { useLocale } from '@cloud-ru/uikit-product-locale';
@@ -14,6 +14,7 @@ import { ButtonFilled, ButtonFilledProps, ButtonOutline, ButtonOutlineProps } fr
 import { Typography } from '@snack-uikit/typography';
 
 import { HERO_COLORS } from '../../constants';
+import { HeroActionRow } from '../../helperComponents/HeroActionRow/HeroActionRow';
 import { HeroColor } from '../../types';
 import { PlatformLink, PlatformLinkProps } from './components';
 import styles from './styles.module.scss';
@@ -29,6 +30,8 @@ export type HeroMainProps = WithSupportProps<
     image?: string;
     /** Видео */
     video?: SiteVideoProps['video'];
+    /** Действие страницы в верхней строке Hero */
+    pageAction?: ReactNode;
     /** Хлебные крошки для продукта */
     breadcrumbs: BreadcrumbsProps['items'];
     /** Тэги */
@@ -58,6 +61,7 @@ export function HeroMain({
   image,
   video,
   breadcrumbs,
+  pageAction,
   tags = [],
   platforms = [],
   handlePlatformClick,
@@ -82,23 +86,31 @@ export function HeroMain({
         data-section-background={backgroundColor}
       >
         <div className={styles.contentWrapper} {...extractSupportProps(rest)} data-layout-type={layoutType}>
-          <div className={styles.content} data-layout-type={layoutType}>
+          <div
+            className={styles.content}
+            data-layout-type={layoutType}
+            data-with-page-action={Boolean(pageAction) || undefined}
+          >
             <div className={styles.left} data-layout-type={layoutType}>
               <div className={styles.leftContent} data-layout-type={layoutType}>
-                <Breadcrumbs size='xs' items={breadcrumbs} data-test-id='hero-main__breadcrumbs' />
+                <HeroActionRow action={layoutType === 'mobile' ? undefined : pageAction}>
+                  <Breadcrumbs size='xs' items={breadcrumbs} data-test-id='hero-main__breadcrumbs' />
+                </HeroActionRow>
 
-                {tags.length > 0 && (
-                  <div className={styles.tagRow} data-layout-type={layoutType}>
-                    {tags.map(({ text, tip, appearance }) => (
-                      <TagSpecial
-                        key={text}
-                        text={text}
-                        tip={tip}
-                        appearance={appearance}
-                        className={styles.promoTag}
-                      />
-                    ))}
-                  </div>
+                {(tags.length > 0 || (layoutType === 'mobile' && pageAction)) && (
+                  <HeroActionRow action={layoutType === 'mobile' ? pageAction : undefined}>
+                    <div className={styles.tagRow} data-layout-type={layoutType}>
+                      {tags.map(({ text, tip, appearance }) => (
+                        <TagSpecial
+                          key={text}
+                          text={text}
+                          tip={tip}
+                          appearance={appearance}
+                          className={styles.promoTag}
+                        />
+                      ))}
+                    </div>
+                  </HeroActionRow>
                 )}
 
                 <div className={styles.textWrapper}>

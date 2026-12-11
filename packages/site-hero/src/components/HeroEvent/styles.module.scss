@@ -186,3 +186,20 @@
     }
   }
 }
+
+.heroEvent[data-with-page-action] {
+  &[data-layout-type='desktop'],
+  &[data-layout-type='desktopSmall'] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: ds.$dimension-8m;
+
+    .content {
+      display: contents;
+    }
+
+    .left {
+      grid-column: 1;
+    }
+  }
+}

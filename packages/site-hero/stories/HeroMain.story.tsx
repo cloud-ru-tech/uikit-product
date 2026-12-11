@@ -225,3 +225,11 @@ export const heroMain: StoryObj<StoryProps> = {
     },
   },
 };
+
+export const withPageAction: StoryObj<StoryProps> = {
+  ...heroMain,
+  args: {
+    ...heroMain.args,
+    pageAction: <button onClick={() => window.alert('Страница сохранена')}>Добавить в закладки</button>,
+  },
+};
