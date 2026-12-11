@@ -20,14 +20,14 @@ export type UserDetailsDropdownProps = UserDetailsProps & {
 };
 
 export function UserDetailsDropdown(props: UserDetailsDropdownProps) {
-  const { items, counter = 0, onClickDropdownContent } = props;
+  const { items, emptyContent, counter = 0, onClickDropdownContent } = props;
   const profile = getUserProfile(props);
 
   const [open, setOpen] = useState(false);
 
-  const hasItems = Boolean(items?.length);
+  const hasMenuContent = Boolean(items?.length || emptyContent);
 
-  if (!profile && !hasItems) {
+  if (!profile && !hasMenuContent) {
     return null;
   }
 
@@ -38,16 +38,16 @@ export function UserDetailsDropdown(props: UserDetailsDropdownProps) {
 
   return (
     <Dropdown
-      className={hasItems && profile ? styles.profilePopup : undefined}
-      offset={hasItems && profile ? 4 : 8}
+      className={hasMenuContent && profile ? styles.profilePopup : undefined}
+      offset={hasMenuContent && profile ? 4 : 8}
       placement='bottom-end'
       open={open}
       onOpenChange={handleOpenChange}
       content={
-        <div className={styles.wrapper} data-has-items={hasItems || undefined}>
+        <div className={styles.wrapper} data-menu={hasMenuContent || undefined}>
           <UserDetailsInline
             {...props}
-            className={hasItems ? undefined : styles.container}
+            className={hasMenuContent ? undefined : styles.container}
             withDivider
             items={
               items?.map(item => ({

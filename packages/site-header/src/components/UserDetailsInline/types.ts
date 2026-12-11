@@ -1,3 +1,5 @@
+import type { ReactNode } from 'react';
+
 import type { BaseItemProps } from '@snack-uikit/list';
 
 export type UserProfile = {
@@ -14,4 +16,9 @@ type MenuItems = {
   items: BaseItemProps[];
 };
 
-export type UserDetailsProps = MenuItems | (UserProfile & Partial<MenuItems>);
+export type UserDetailsProps = (MenuItems | (UserProfile & Partial<MenuItems>)) & {
+  /** Содержимое вместо пустого списка пунктов. */
+  emptyContent?: ReactNode;
+  /** Подсказка под списком или его пустым состоянием. */
+  footer?: ReactNode;
+};

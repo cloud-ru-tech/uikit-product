@@ -170,10 +170,24 @@ export const guestDetailsWithHistory: StoryObj<UserDetailsDropdownProps> = {
   args: {
     items: profileItems,
     counter: 2,
+    footer: <a href='/login'>Войдите в аккаунт</a>,
   },
 };
 
 export const inlineDetailsWithItems: StoryObj<UserDetailsInlineProps> = {
   render: TemplateUserDetailsInline,
   args: { items: profileItems },
+};
+
+export const guestWithEmptyMenu: StoryObj<UserDetailsDropdownProps> = {
+  render: TemplateHeaderWithProfile,
+  args: {
+    items: [],
+    emptyContent: <div>Закладок и заявок пока нет</div>,
+  },
+};
+
+export const profileWithEmptyMenu: StoryObj<UserDetailsDropdownProps> = {
+  render: TemplateHeaderWithProfile,
+  args: { ...userDetailsDropdown.args, ...guestWithEmptyMenu.args },
 };

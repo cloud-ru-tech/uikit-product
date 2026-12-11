@@ -29,16 +29,19 @@ function getExitItem(onClick: () => void, withDivider?: boolean): ItemProps {
 }
 
 export function UserDetailsInline(props: UserDetailsInlineProps) {
-  const { items = EMPTY_ITEMS, withDivider, className } = props;
+  const { items = EMPTY_ITEMS, emptyContent, footer, withDivider, className } = props;
   const profile = getUserProfile(props);
 
-  if (items.length > 0) {
-    const menuItems = profile ? [...items, getExitItem(profile.onClickExit, withDivider)] : items;
+  if (items.length > 0 || emptyContent) {
+    const exitItem = profile && getExitItem(profile.onClickExit, withDivider);
+    const menuItems = exitItem ? [...items, exitItem] : items;
 
     return (
       <div className={cn(styles.profileMenu, className)}>
         {profile && <UserInfo userName={profile.userName} lastName={profile.lastName} menuRow />}
-        <List size='s' items={menuItems} />
+        {!items.length && emptyContent}
+        {menuItems.length > 0 && <List size='s' items={menuItems} />}
+        {footer}
       </div>
     );
   }
