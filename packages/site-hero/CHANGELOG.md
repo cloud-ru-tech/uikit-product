@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# 2.4.0 (2026-12-11)
+
+
+### Features
+
+* **SITE-12619:** support page actions in site heroes ([a1a5745](https://github.com/cloud-ru-tech/uikit-product/commit/a1a574588f62b61d82ddfa21bbc8efa4bfba946f))
+
+
+
+
+
 ## 2.3.2 (2026-11-30)
 
 **Note:** Version bump only for package @cloud-ru/uikit-product-site-hero

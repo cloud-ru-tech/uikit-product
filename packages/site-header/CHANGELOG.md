@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# 3.4.0 (2026-12-11)
+
+
+### Features
+
+* **SITE-12619:** add empty states and footers to profile menus ([85ee401](https://github.com/cloud-ru-tech/uikit-product/commit/85ee40100f545f984e2e8b0d54ceb572f94e523a))
+
+
+
+
+
 # 3.3.0 (2026-12-10)
 
 
