@@ -201,5 +201,13 @@
     .left {
       grid-column: 1;
     }
+
+    &[data-with-image] {
+      column-gap: ds.$dimension-3m;
+
+      .left {
+        margin-right: ds.$dimension-5m;
+      }
+    }
   }
 }

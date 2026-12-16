@@ -78,6 +78,7 @@ export function HeroEvent({
           className={styles.heroEvent}
           data-layout-type={layoutType}
           data-with-page-action={Boolean(pageAction) || undefined}
+          data-with-image={Boolean(image) || undefined}
         >
           <HeroActionRow action={pageAction}>
             <Breadcrumbs size='xs' items={breadcrumbs} data-test-id='hero-event__breadcrumbs' />

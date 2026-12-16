@@ -90,6 +90,7 @@ export function HeroMain({
             className={styles.content}
             data-layout-type={layoutType}
             data-with-page-action={Boolean(pageAction) || undefined}
+            data-with-image={Boolean(image) || undefined}
           >
             <div className={styles.left} data-layout-type={layoutType}>
               <div className={styles.leftContent} data-layout-type={layoutType}>
