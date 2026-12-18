@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 2.4.1 (2026-12-18)
+
+
+### Bug Fixes
+
+* **SITE-12652:** align hero page actions with the illustration ([b6aea92](https://github.com/cloud-ru-tech/uikit-product/commit/b6aea926f32d973d33fe96cfb0168c0d3ee414ea))
+
+
+
+
+
 # 2.4.0 (2026-12-11)
 
 
