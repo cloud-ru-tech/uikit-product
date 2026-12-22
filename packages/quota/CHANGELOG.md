@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# 4.1.0 (2026-12-22)
+
+
+### Features
+
+* **LK-8676:** show binary quota status in quota widget ([d8fe895](https://github.com/cloud-ru-tech/uikit-product/commit/d8fe89548c979be962d4742f6c690825e5079e3f))
+
+
+
+
+
 ## 4.0.1 (2026-11-30)
 
 **Note:** Version bump only for package @cloud-ru/uikit-product-quota
